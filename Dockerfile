@@ -31,4 +31,4 @@ RUN test -f /app/data/index/active/children.json \
 EXPOSE 8000
 
 # Railway injects PORT. Bind 0.0.0.0. No bash start script.
-CMD ["sh", "-c", "exec python -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --app-dir /app/backend"]
+CMD ["sh", "-c", "export PYTHONPATH=/app/backend; exec python -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --app-dir backend"]
