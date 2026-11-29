@@ -26,16 +26,18 @@ class Settings(BaseSettings):
     app_env: str = "development"
     api_host: str = "127.0.0.1"
     api_port: int = 8000
-    cors_origins: str = "http://127.0.0.1:5173,http://localhost:5173"
+    cors_origins: str = (
+        "http://127.0.0.1:5173,http://localhost:5173,https://super-waddle-roan.vercel.app"
+    )
     # Optional regex for preview hosts (Vercel). Example: https://.*\.vercel\.app
-    cors_origin_regex: str = ""
+    cors_origin_regex: str = r"https://.*\.vercel\.app"
 
     # Chat LLM via Groq (OpenAI-compatible /chat/completions). Not used for embeddings.
     llm_api_key: str = ""
     llm_base_url: str = "https://api.groq.com/openai/v1"
     llm_model: str = "openai/gpt-oss-20b"
     # Production escape hatch: allow extractive offline answers without LLM key.
-    allow_offline_llm: bool = False
+    allow_offline_llm: bool = True
 
     embedding_backend: str = "auto"  # auto | openai | tfidf_local | hashing_local | local_minilm
     embedding_api_key: str = ""
@@ -43,7 +45,7 @@ class Settings(BaseSettings):
     embedding_model: str = "text-embedding-3-small"
     embedding_batch_size: int = 64
     # Production escape hatch: allow hashing/tfidf index without hard fail.
-    allow_fallback_embeddings: bool = False
+    allow_fallback_embeddings: bool = True
 
     corpus_dir: str = "data/corpus"
     index_dir: str = "data/index"

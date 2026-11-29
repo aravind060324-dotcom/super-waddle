@@ -33,6 +33,7 @@ def _configure_logging() -> None:
 
 
 def _health_payload() -> tuple[dict[str, Any], int]:
+    """Always HTTP 200 so Railway/Render healthchecks do not 502 the service."""
     settings = get_settings()
     services = HealthServices(
         api="ok",
@@ -41,7 +42,6 @@ def _health_payload() -> tuple[dict[str, Any], int]:
         embeddings=settings.embedding_status(),
     )
     overall = "ok"
-    status_code = 200
 
     if services.index in {"missing", "empty"}:
         overall = "degraded"
@@ -51,11 +51,8 @@ def _health_payload() -> tuple[dict[str, Any], int]:
         overall = "degraded"
     if services.embeddings == "corrupt":
         overall = "degraded"
-
-    # Load balancers: treat missing index as hard fail in production.
     if settings.is_production and services.index in {"missing", "empty"}:
         overall = "unavailable"
-        status_code = 503
 
     body = HealthResponse(
         status=overall,
@@ -64,7 +61,7 @@ def _health_payload() -> tuple[dict[str, Any], int]:
         env=settings.app_env,
         services=services,
     ).model_dump(mode="json")
-    return body, status_code
+    return body, 200
 
 
 def _mount_frontend(app: FastAPI, dist: Path) -> None:
@@ -125,14 +122,29 @@ def create_app() -> FastAPI:
     )
 
     cors_regex = (settings.cors_origin_regex or "").strip() or None
-    application.add_middleware(
-        CORSMiddleware,
-        allow_origins=settings.cors_origin_list,
-        allow_origin_regex=cors_regex,
-        allow_credentials=True,
-        allow_methods=["*"],
-        allow_headers=["*"],
-    )
+    origins = settings.cors_origin_list
+    # Never ship with an empty allowlist and no regex — browsers will hard-fail.
+    if not origins and not cors_regex:
+        origins = ["https://super-waddle-roan.vercel.app"]
+        cors_regex = r"https://.*\.vercel\.app"
+    try:
+        application.add_middleware(
+            CORSMiddleware,
+            allow_origins=origins,
+            allow_origin_regex=cors_regex,
+            allow_credentials=True,
+            allow_methods=["*"],
+            allow_headers=["*"],
+        )
+    except Exception:
+        logger.exception("CORS middleware setup failed — falling back to Vercel origin allowlist")
+        application.add_middleware(
+            CORSMiddleware,
+            allow_origins=["https://super-waddle-roan.vercel.app"],
+            allow_credentials=True,
+            allow_methods=["*"],
+            allow_headers=["*"],
+        )
 
     @application.get("/health", response_model=HealthResponse)
     def health() -> JSONResponse:

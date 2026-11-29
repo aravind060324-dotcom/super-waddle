@@ -29,23 +29,22 @@ Browser (Vercel)  --POST /ask-->  FastAPI (Railway)  -->  Groq LLM + Embedding A
 
 1. [Railway](https://railway.app) → **New Project** → **Deploy from GitHub** → select this repo.  
 2. **Root Directory must be `/` (repo root)** — do **not** set it to `frontend` or `backend`.  
-3. Builder: leave **Railpack** (default). Config is in `railpack.json` + root `requirements.txt`.  
-   - Alternate: Settings → Build → **Dockerfile**, with `RAILWAY_DOCKERFILE_PATH=Dockerfile`.  
-4. Generate a public domain: **Settings → Networking → Generate Domain**  
-   Example: `https://mf-faq-production.up.railway.app`
+3. Builder: **Dockerfile** (Settings → Build → Dockerfile). Set `RAILWAY_DOCKERFILE_PATH=Dockerfile` if asked.  
+4. Clear any custom Start Command override that still runs `bash scripts/railway_start.sh` —  
+   `railway.toml` / Dockerfile already start uvicorn on `0.0.0.0:$PORT`.  
+5. Generate a public domain: **Settings → Networking → Generate Domain**  
+   Example: `https://mf-faq-production.up.railway.app`  
+6. After the domain changes, update Vercel `VITE_API_BASE` to that HTTPS URL and **redeploy** Vercel.
 
-### 2.1b Fix: “Railpack could not determine how to build the app”
+### 2.1b Fix: “Application failed to respond” / 502
 
-Usually means the service root/layout was not detectable. This repo is fixed for Railpack via:
-
-| File | Role |
-|------|------|
-| `railpack.json` | Forces `provider: python`, ingest build, start script |
-| `requirements.txt` (root) | Lists `fastapi` / `uvicorn` so Railpack detects the API |
-| `Procfile` / `railway.toml` | Start: `bash scripts/railway_start.sh` |
-| `.python-version` | `3.11` |
-
-Then: **commit + push**, trigger **Redeploy**. Confirm Root Directory is blank/`/`.
+| Check | Action |
+|------|--------|
+| Builder | Must be **Dockerfile**, not a broken Railpack/custom bash start |
+| Root Directory | Blank / `/` only |
+| Deploy logs | Must show `Uvicorn running on http://0.0.0.0:$PORT` |
+| `/health` | Must return HTTP 200 JSON (status may be `degraded`) |
+| Vercel `VITE_API_BASE` | Exact current Railway HTTPS origin (no trailing slash) |
 
 ### 2.2 Environment variables
 

@@ -4,15 +4,8 @@
   "packages": {
     "python": "3.11"
   },
-  "steps": {
-    "build": {
-      "commands": [
-        "EMBEDDING_BACKEND=hashing_local PYTHONPATH=backend python scripts/ingest.py || true"
-      ]
-    }
-  },
   "deploy": {
-    "startCommand": "python scripts/railway_start.py",
+    "startCommand": "python -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --app-dir backend",
     "variables": {
       "PYTHONPATH": "backend",
       "SERVE_FRONTEND": "false",
@@ -20,6 +13,7 @@
       "ALLOW_FALLBACK_EMBEDDINGS": "true",
       "ALLOW_OFFLINE_LLM": "true",
       "EMBEDDING_BACKEND": "hashing_local",
+      "CORS_ORIGINS": "https://super-waddle-roan.vercel.app",
       "CORS_ORIGIN_REGEX": "https://.*\\.vercel\\.app",
       "DISCLAIMER": "Facts-only. No investment advice."
     }

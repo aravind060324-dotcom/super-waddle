@@ -1,4 +1,4 @@
-# Backend image for Railway (frontend deploys separately on Vercel).
+# Railway backend image — keep this path boring and reliable.
 FROM python:3.11-slim
 
 WORKDIR /app
@@ -11,6 +11,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     ALLOW_FALLBACK_EMBEDDINGS=true \
     ALLOW_OFFLINE_LLM=true \
     EMBEDDING_BACKEND=hashing_local \
+    CORS_ORIGINS=https://super-waddle-roan.vercel.app \
     CORS_ORIGIN_REGEX="https://.*\\.vercel\\.app" \
     DISCLAIMER="Facts-only. No investment advice."
 
@@ -18,16 +19,16 @@ COPY backend/requirements.txt /app/backend/requirements.txt
 RUN pip install --no-cache-dir -r /app/backend/requirements.txt
 
 COPY backend /app/backend
-COPY data/corpus /app/data/corpus
-COPY data/registry /app/data/registry
-COPY data/index /app/data/index
-COPY scripts/ingest.py /app/scripts/ingest.py
-COPY scripts/railway_start.py /app/scripts/railway_start.py
-COPY scripts/railway_start.sh /app/scripts/railway_start.sh
+COPY data /app/data
+COPY scripts /app/scripts
 
-RUN (test -f /app/data/index/active/children.json \
-        || EMBEDDING_BACKEND=hashing_local PYTHONPATH=/app/backend python /app/scripts/ingest.py)
+# Fail the image build if bootstrap index is missing (do not rely on runtime ingest).
+RUN test -f /app/data/index/active/children.json \
+    && test -f /app/data/index/active/meta.json \
+    && echo "Index OK" \
+    && python -c "from app.main import app; print('import OK', app.title)"
 
 EXPOSE 8000
 
-CMD ["python", "/app/scripts/railway_start.py"]
+# Railway injects PORT. Bind 0.0.0.0. No bash start script.
+CMD ["sh", "-c", "exec python -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --app-dir /app/backend"]
