@@ -11,6 +11,11 @@ export SERVE_FRONTEND="${SERVE_FRONTEND:-false}"
 PORT="${PORT:-8000}"
 # Docker/Railpack bake a hashing_local index; do not crash without OpenAI embeddings.
 export ALLOW_FALLBACK_EMBEDDINGS="${ALLOW_FALLBACK_EMBEDDINGS:-true}"
+# Allow Vercel UI without forcing exact CORS_ORIGINS (still overrideable).
+export CORS_ORIGIN_REGEX="${CORS_ORIGIN_REGEX:-https://.*\\.vercel\\.app}"
+# If Groq key missing, keep API up with extractive answers instead of crash-loop.
+export ALLOW_OFFLINE_LLM="${ALLOW_OFFLINE_LLM:-true}"
+export DISCLAIMER="${DISCLAIMER:-Facts-only. No investment advice.}"
 
 run_ingest() {
   echo "Running ingest..."

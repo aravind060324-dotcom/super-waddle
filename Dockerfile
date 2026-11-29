@@ -8,7 +8,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONPATH=/app/backend \
     APP_ENV=production \
     SERVE_FRONTEND=false \
-    ALLOW_FALLBACK_EMBEDDINGS=true
+    ALLOW_FALLBACK_EMBEDDINGS=true \
+    ALLOW_OFFLINE_LLM=true \
+    CORS_ORIGIN_REGEX="https://.*\\.vercel\\.app" \
+    DISCLAIMER="Facts-only. No investment advice."
 
 COPY backend/requirements.txt /app/backend/requirements.txt
 RUN pip install --no-cache-dir -r /app/backend/requirements.txt
