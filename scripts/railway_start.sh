@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# Railway / container entrypoint. Index is baked at Docker build (hashing fallback).
-# Set RAILWAY_REINGEST=true + EMBEDDING_API_KEY to rebuild dense vectors on boot.
-set -euo pipefail
+# Railway entrypoint. Do not crash the whole service if optional re-ingest fails.
+set -uo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
@@ -11,14 +10,30 @@ export SERVE_FRONTEND="${SERVE_FRONTEND:-false}"
 
 PORT="${PORT:-8000}"
 
+run_ingest() {
+  echo "Running ingest..."
+  if python scripts/ingest.py; then
+    echo "Ingest OK"
+    return 0
+  fi
+  echo "WARN: ingest failed (check EMBEDDING_API_KEY / OpenAI credits)"
+  return 1
+}
+
 if [[ "${RAILWAY_REINGEST:-false}" == "true" ]]; then
-  echo "RAILWAY_REINGEST=true — rebuilding index..."
-  python scripts/ingest.py
+  run_ingest || true
 elif [[ ! -f data/index/active/children.json ]]; then
-  echo "No active index — running ingest..."
-  python scripts/ingest.py
+  if ! run_ingest; then
+    echo "ERROR: no active index and ingest failed — cannot start"
+    exit 1
+  fi
 else
   echo "Using existing active index at data/index/active/"
+fi
+
+if [[ ! -f data/index/active/children.json ]]; then
+  echo "ERROR: data/index/active/children.json missing"
+  exit 1
 fi
 
 echo "Starting uvicorn on 0.0.0.0:${PORT} (APP_ENV=${APP_ENV})"
