@@ -31,6 +31,9 @@ npm-debug.log*
 # Generated indexes + embedding cache (rebuild via scripts/ingest.py)
 data/index/**
 !data/index/.gitkeep
+# Bootstrap active index so Railway/Render can start without a successful re-ingest
+!data/index/active/
+!data/index/active/**
 
 # Curated cleaned JSON + researched raw markdown under data/corpus/ ARE tracked
 # (generated index under data/index/ remains ignored)

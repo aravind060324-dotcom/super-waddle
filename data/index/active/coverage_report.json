@@ -1,0 +1,193 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "child_count": 45,
+    "parent_count": 45,
+    "factual_count": 40,
+    "dup_chunk_ids": 0,
+    "avg_child_tokens": 90.5,
+    "token_band_ratio": 1.0,
+    "orphan_parents": 0
+  },
+  "coverage": {
+    "hdfc_large_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "hdfc_mid_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "hdfc_small_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "hdfc_multi_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "hdfc_silver_etf_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    }
+  },
+  "smoke": {
+    "ok": true,
+    "passed": 10,
+    "total": 10,
+    "cases": [
+      {
+        "query": "expense ratio HDFC Large Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_large_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "exit load HDFC Large Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_large_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio HDFC Mid Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_mid_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "exit load HDFC Mid Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_mid_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio HDFC Small Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_small_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "exit load HDFC Small Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_small_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio HDFC Multi Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_multi_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "exit load HDFC Multi Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_multi_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio HDFC Silver ETF",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct"
+          }
+        ]
+      },
+      {
+        "query": "exit load HDFC Silver ETF FoF",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct"
+          }
+        ]
+      }
+    ]
+  }
+}

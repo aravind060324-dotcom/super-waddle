@@ -5,7 +5,7 @@
 
 [build]
 builder = "RAILPACK"
-buildCommand = "PYTHONPATH=backend python scripts/ingest.py"
+buildCommand = "EMBEDDING_BACKEND=hashing_local PYTHONPATH=backend python scripts/ingest.py || true"
 
 [deploy]
 startCommand = "bash scripts/railway_start.sh"

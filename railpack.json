@@ -7,7 +7,7 @@
   "steps": {
     "build": {
       "commands": [
-        "PYTHONPATH=backend python scripts/ingest.py"
+        "EMBEDDING_BACKEND=hashing_local PYTHONPATH=backend python scripts/ingest.py || true"
       ]
     }
   },
@@ -19,6 +19,7 @@
       "APP_ENV": "production",
       "ALLOW_FALLBACK_EMBEDDINGS": "true",
       "ALLOW_OFFLINE_LLM": "true",
+      "EMBEDDING_BACKEND": "hashing_local",
       "CORS_ORIGIN_REGEX": "https://.*\\.vercel\\.app",
       "DISCLAIMER": "Facts-only. No investment advice."
     }

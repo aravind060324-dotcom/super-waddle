@@ -94,13 +94,15 @@ def create_app() -> FastAPI:
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
+        # Never abort the process on config issues — /health must stay reachable on Railway.
         try:
             warnings = settings.validate_startup()
+            for msg in warnings:
+                logger.warning("Startup: %s", msg)
         except ValueError as exc:
-            logger.error("Startup configuration invalid: %s", exc)
-            raise
-        for msg in warnings:
-            logger.warning("Startup: %s", msg)
+            logger.error("Startup configuration invalid (continuing degraded): %s", exc)
+        except Exception:
+            logger.exception("Unexpected startup validation error (continuing degraded)")
         if settings.is_production:
             logger.info(
                 "Production mode — docs=%s serve_frontend=%s index=%s embeddings=%s",

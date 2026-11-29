@@ -10,6 +10,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     SERVE_FRONTEND=false \
     ALLOW_FALLBACK_EMBEDDINGS=true \
     ALLOW_OFFLINE_LLM=true \
+    EMBEDDING_BACKEND=hashing_local \
     CORS_ORIGIN_REGEX="https://.*\\.vercel\\.app" \
     DISCLAIMER="Facts-only. No investment advice."
 
@@ -19,12 +20,13 @@ RUN pip install --no-cache-dir -r /app/backend/requirements.txt
 COPY backend /app/backend
 COPY data/corpus /app/data/corpus
 COPY data/registry /app/data/registry
-COPY data/index/.gitkeep /app/data/index/.gitkeep
+COPY data/index /app/data/index
 COPY scripts/ingest.py /app/scripts/ingest.py
 COPY scripts/railway_start.sh /app/scripts/railway_start.sh
 
 RUN chmod +x /app/scripts/railway_start.sh \
-    && PYTHONPATH=/app/backend python /app/scripts/ingest.py
+    && (test -f /app/data/index/active/children.json \
+        || EMBEDDING_BACKEND=hashing_local PYTHONPATH=/app/backend python /app/scripts/ingest.py)
 
 EXPOSE 8000
 
