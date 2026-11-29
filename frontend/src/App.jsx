@@ -1,8 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 
 const DISCLAIMER = "Facts-only. No investment advice.";
-// Trailing slash stripped so `${API_BASE}/ask` is safe for Railway/Vercel URLs.
-const API_BASE = String(import.meta.env.VITE_API_BASE || "").replace(/\/$/, "");
+
+/** Normalize Vercel VITE_API_BASE (allow host-only values; strip trailing slash). */
+function resolveApiBase(raw) {
+  let base = String(raw || "").trim().replace(/\/$/, "");
+  if (!base) return "";
+  if (!/^https?:\/\//i.test(base)) {
+    base = `https://${base}`;
+  }
+  return base.replace(/\/$/, "");
+}
+
+const API_BASE = resolveApiBase(import.meta.env.VITE_API_BASE);
 
 const EXAMPLES = [
   {

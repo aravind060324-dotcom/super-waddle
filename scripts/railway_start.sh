@@ -9,6 +9,8 @@ export APP_ENV="${APP_ENV:-production}"
 export SERVE_FRONTEND="${SERVE_FRONTEND:-false}"
 
 PORT="${PORT:-8000}"
+# Docker/Railpack bake a hashing_local index; do not crash without OpenAI embeddings.
+export ALLOW_FALLBACK_EMBEDDINGS="${ALLOW_FALLBACK_EMBEDDINGS:-true}"
 
 run_ingest() {
   echo "Running ingest..."

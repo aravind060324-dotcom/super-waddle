@@ -7,7 +7,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/backend \
     APP_ENV=production \
-    SERVE_FRONTEND=false
+    SERVE_FRONTEND=false \
+    ALLOW_FALLBACK_EMBEDDINGS=true
 
 COPY backend/requirements.txt /app/backend/requirements.txt
 RUN pip install --no-cache-dir -r /app/backend/requirements.txt

@@ -177,15 +177,19 @@ class Settings(BaseSettings):
                 )
 
             emb = self.embedding_status()
-            if emb == "fallback" and not self.allow_fallback_embeddings:
-                raise ValueError(
-                    "Active index uses hashing/tfidf fallback embeddings; "
-                    "set EMBEDDING_API_KEY, re-ingest, or set ALLOW_FALLBACK_EMBEDDINGS=true"
-                )
-            if emb == "fallback" and self.allow_fallback_embeddings:
-                warnings.append(
-                    "ALLOW_FALLBACK_EMBEDDINGS=true — dense index is hashing/tfidf fallback"
-                )
+            if emb == "fallback":
+                # Hashing/tfidf index is common on Railway when OpenAI embeddings
+                # are unavailable. Warn instead of killing the process so /health
+                # and /ask stay reachable; set EMBEDDING_API_KEY + re-ingest for quality.
+                if self.allow_fallback_embeddings:
+                    warnings.append(
+                        "ALLOW_FALLBACK_EMBEDDINGS=true — dense index is hashing/tfidf fallback"
+                    )
+                else:
+                    warnings.append(
+                        "Index uses hashing/tfidf fallback embeddings; "
+                        "set EMBEDDING_API_KEY + re-ingest, or ALLOW_FALLBACK_EMBEDDINGS=true"
+                    )
             if emb == "corrupt":
                 raise ValueError("Active index meta.json missing or unreadable")
 
