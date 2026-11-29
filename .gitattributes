@@ -1,0 +1,4 @@
+# Force LF for shell/Python entrypoints so Railway/Linux does not choke on CRLF.
+*.sh text eol=lf
+scripts/railway_start.py text eol=lf
+Procfile text eol=lf

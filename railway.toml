@@ -8,7 +8,7 @@ builder = "RAILPACK"
 buildCommand = "EMBEDDING_BACKEND=hashing_local PYTHONPATH=backend python scripts/ingest.py || true"
 
 [deploy]
-startCommand = "bash scripts/railway_start.sh"
+startCommand = "python scripts/railway_start.py"
 healthcheckPath = "/health"
 healthcheckTimeout = 120
 restartPolicyType = "ON_FAILURE"

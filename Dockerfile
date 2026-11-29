@@ -22,12 +22,12 @@ COPY data/corpus /app/data/corpus
 COPY data/registry /app/data/registry
 COPY data/index /app/data/index
 COPY scripts/ingest.py /app/scripts/ingest.py
+COPY scripts/railway_start.py /app/scripts/railway_start.py
 COPY scripts/railway_start.sh /app/scripts/railway_start.sh
 
-RUN chmod +x /app/scripts/railway_start.sh \
-    && (test -f /app/data/index/active/children.json \
+RUN (test -f /app/data/index/active/children.json \
         || EMBEDDING_BACKEND=hashing_local PYTHONPATH=/app/backend python /app/scripts/ingest.py)
 
 EXPOSE 8000
 
-CMD ["/app/scripts/railway_start.sh"]
+CMD ["python", "/app/scripts/railway_start.py"]

@@ -12,7 +12,7 @@
     }
   },
   "deploy": {
-    "startCommand": "bash scripts/railway_start.sh",
+    "startCommand": "python scripts/railway_start.py",
     "variables": {
       "PYTHONPATH": "backend",
       "SERVE_FRONTEND": "false",
