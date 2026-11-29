@@ -1,0 +1,41 @@
+# Render Blueprint — API only (UI stays on Vercel).
+# Dashboard: New → Blueprint → connect this repo
+# Or create a Web Service and paste the build/start commands below.
+# https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: mf-faq-api
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r requirements.txt && PYTHONPATH=backend python scripts/ingest.py
+    startCommand: bash scripts/render_start.sh
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: DISCLAIMER
+        value: Facts-only. No investment advice.
+      - key: ALLOW_FALLBACK_EMBEDDINGS
+        value: "true"
+      - key: ALLOW_OFFLINE_LLM
+        value: "false"
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: openai/gpt-oss-20b
+      - key: EMBEDDING_BASE_URL
+        value: https://api.openai.com/v1
+      - key: EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: LLM_API_KEY
+        sync: false
+      - key: EMBEDDING_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.vercel\.app

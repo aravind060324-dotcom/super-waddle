@@ -1,0 +1,26 @@
+# Example systemd unit (Linux). Copy to /etc/systemd/system/mf-faq.service
+# Adjust User, WorkingDirectory, and EnvironmentFile paths.
+#
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now mf-faq
+
+[Unit]
+Description=Mutual Fund FAQ Assistant (FastAPI)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/mf-faq
+EnvironmentFile=/opt/mf-faq/.env
+Environment=PYTHONPATH=/opt/mf-faq/backend
+ExecStart=/opt/mf-faq/.venv/bin/python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers
+Restart=on-failure
+RestartSec=5
+
+# Harden lightly
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

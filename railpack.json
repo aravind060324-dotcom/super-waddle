@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "provider": "python",
+  "packages": {
+    "python": "3.11"
+  },
+  "steps": {
+    "build": {
+      "commands": [
+        "PYTHONPATH=backend python scripts/ingest.py"
+      ]
+    }
+  },
+  "deploy": {
+    "startCommand": "bash scripts/railway_start.sh",
+    "variables": {
+      "PYTHONPATH": "backend",
+      "SERVE_FRONTEND": "false",
+      "APP_ENV": "production"
+    }
+  }
+}

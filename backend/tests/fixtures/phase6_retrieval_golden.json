@@ -1,0 +1,75 @@
+{
+  "factual": [
+    {
+      "query": "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load for HDFC Large Cap Direct Growth?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Expense ratio of HDFC Mid Cap Fund Direct Growth?",
+      "scheme_id": "hdfc_mid_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "What is the exit load for HDFC Mid Cap Fund Direct Growth?",
+      "scheme_id": "hdfc_mid_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Expense ratio of HDFC Small Cap Fund?",
+      "scheme_id": "hdfc_small_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load for HDFC Small Cap Direct Growth?",
+      "scheme_id": "hdfc_small_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "What is the expense ratio of HDFC Multi Cap?",
+      "scheme_id": "hdfc_multi_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load on HDFC Multi Cap Fund Direct Growth?",
+      "scheme_id": "hdfc_multi_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Expense ratio of HDFC Silver ETF FoF Direct Growth?",
+      "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "What is the exit load for HDFC Silver ETF FoF?",
+      "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Minimum SIP for HDFC Small Cap?",
+      "scheme_id": "hdfc_small_cap_direct_growth",
+      "topic": "min_sip"
+    },
+    {
+      "query": "What is the TER of HDFC Large Cap?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "expense_ratio",
+      "keyword": "TER"
+    },
+    {
+      "query": "Riskometer of HDFC Mid Cap Fund?",
+      "scheme_id": "hdfc_mid_cap_direct_growth",
+      "topic": "riskometer"
+    },
+    {
+      "query": "Benchmark for HDFC Silver ETF FoF?",
+      "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+      "topic": "benchmark"
+    }
+  ]
+}

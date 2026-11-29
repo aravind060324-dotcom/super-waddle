@@ -1,0 +1,27 @@
+# Backend image for Railway (frontend deploys separately on Vercel).
+FROM python:3.11-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app/backend \
+    APP_ENV=production \
+    SERVE_FRONTEND=false
+
+COPY backend/requirements.txt /app/backend/requirements.txt
+RUN pip install --no-cache-dir -r /app/backend/requirements.txt
+
+COPY backend /app/backend
+COPY data/corpus /app/data/corpus
+COPY data/registry /app/data/registry
+COPY data/index/.gitkeep /app/data/index/.gitkeep
+COPY scripts/ingest.py /app/scripts/ingest.py
+COPY scripts/railway_start.sh /app/scripts/railway_start.sh
+
+RUN chmod +x /app/scripts/railway_start.sh \
+    && PYTHONPATH=/app/backend python /app/scripts/ingest.py
+
+EXPOSE 8000
+
+CMD ["/app/scripts/railway_start.sh"]

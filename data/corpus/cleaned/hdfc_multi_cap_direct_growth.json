@@ -1,0 +1,68 @@
+{
+  "scheme_id": "hdfc_multi_cap_direct_growth",
+  "name": "HDFC Multi Cap Fund – Direct Growth",
+  "plan": "Direct Growth",
+  "amc": "HDFC Mutual Fund",
+  "category": "Multi Cap",
+  "facts_as_of": "2026-11-27",
+  "sources": {
+    "amc": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+    "seed": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+  },
+  "facts": {
+    "expense_ratio": {
+      "text": "Expense ratio / TER is the annual fee charged to manage the scheme, expressed as a percentage of average net assets and reflected in the published NAV. Including additional expenses and GST on management fees where applicable, the Direct Growth TER for HDFC Multi Cap Fund – Direct Growth is 0.95% as disclosed on the cited source (facts as of 2026-11-27). Always re-check the AMC Total Expense Ratio disclosure before using this number for decisions. This FAQ reports the disclosed TER only and does not compare funds or recommend investments. Direct plan TERs are typically lower than regular plan TERs because distributor commissions are not included. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "0.95%",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    },
+    "exit_load": {
+      "text": "Exit load is a fee that may apply when units are redeemed or switched out within a specified period from allotment. For HDFC Multi Cap Fund – Direct Growth, the current disclosed exit load is: 1% if redeemed within 1 year. No investment advice is provided; confirm the latest load schedule in the AMC scheme documents or SID/KIM. Facts as of 2026-11-27. Entry loads are not levied by mutual funds in India under current regulations. Bonus units and units allotted on dividend reinvestment may have different load treatment as stated by the AMC. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "1% if redeemed within 1 year",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    },
+    "min_sip": {
+      "text": "Systematic Investment Plan (SIP) allows investing a fixed amount at regular intervals in a mutual fund scheme. For HDFC Multi Cap Fund – Direct Growth Direct Growth, the minimum SIP amount published on the cited source is ₹100. Actual acceptance of SIP mandates depends on the platform or distributor and bank setup. Facts as of 2026-11-27. This assistant does not process SIP registrations or collect personal account details. SIP frequency options and available dates are defined by the AMC and the transaction platform you use. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "₹100",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    },
+    "min_lump_sum": {
+      "text": "Lumpsum purchase means investing a one-time amount into the scheme instead of a SIP. For HDFC Multi Cap Fund – Direct Growth Direct Growth, the minimum lumpsum / first investment amount published on the cited source is ₹100. Subsequent purchase minimums may match or differ; check the scheme application form or AMC page. Facts as of 2026-11-27. Lumpsum purchases are subject to applicable KYC and cut-off timing rules on official channels. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "₹100",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "elss_lock_in": {
+      "text": "Equity Linked Savings Schemes (ELSS) carry a statutory three-year lock-in under tax-saving rules. HDFC Multi Cap Fund – Direct Growth is categorized as a non-ELSS scheme for this corpus. Lock-in status: NA (not ELSS). Exit load windows (if any) are separate from ELSS lock-in and may still apply on early redemption. Facts as of 2026-11-27. Tax treatment depends on scheme type and holding period; this FAQ does not provide tax advice. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "NA (not ELSS)",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    },
+    "riskometer": {
+      "text": "SEBI product riskometer classifies mutual fund schemes by risk level for investor labelling. For HDFC Multi Cap Fund – Direct Growth, the disclosed riskometer classification on the cited source is Very High. Risk labelling is not a recommendation and does not predict returns. Facts as of 2026-11-27. Investors should read the scheme information document and consult a registered adviser for suitability questions. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available. Figures can change when the AMC updates TER, load, or scheme documents; always open the citation URL for the latest official disclosure. This corpus entry is facts-only and is not investment advice.",
+      "value": "Very High",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    },
+    "benchmark": {
+      "text": "A scheme benchmark is a market index used to compare scheme performance; this FAQ does not compute returns. For HDFC Multi Cap Fund – Direct Growth, the disclosed benchmark is NIFTY500 MultiCap 50:25:25 TRI. Refer to the official AMC scheme page or factsheet for benchmark methodology and performance tables. Facts as of 2026-11-27. Benchmark composition can change when index providers or SEBI category rules are updated. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available. Figures can change when the AMC updates TER, load, or scheme documents; always open the citation URL for the latest official disclosure. This corpus entry is facts-only and is not investment advice.",
+      "value": "NIFTY500 MultiCap 50:25:25 TRI",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    }
+  },
+  "performance_note": {
+    "text": "Past performance figures for HDFC Multi Cap Fund – Direct Growth may appear on AMC pages and aggregators. This facts-only assistant does not calculate, estimate, or quote returns, CAGR, or rankings. For performance data, open the official AMC scheme page or download the latest factsheet from the citation URL. Past performance is not a guarantee of future results.",
+    "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+    "is_performance_only": true
+  }
+}

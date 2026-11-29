@@ -1,0 +1,95 @@
+{
+  "allowlist_domains": [
+    "www.hdfcfund.com",
+    "hdfcfund.com",
+    "www.amfiindia.com",
+    "amfiindia.com",
+    "www.sebi.gov.in",
+    "investor.sebi.gov.in",
+    "www.camsonline.com",
+    "groww.in"
+  ],
+  "trust_rank": ["sebi", "amfi", "amc", "seed_groww"],
+  "educational": {
+    "amfi": {
+      "url": "https://www.amfiindia.com/investor-corner/online-center/about-mutual-funds",
+      "label": "AMFI — About mutual funds",
+      "source_trust": "amfi"
+    },
+    "sebi": {
+      "url": "https://investor.sebi.gov.in/",
+      "label": "SEBI Investor website",
+      "source_trust": "sebi"
+    }
+  },
+  "schemes": [
+    {
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "name": "HDFC Large Cap Fund – Direct Growth",
+      "aliases": [
+        "hdfc large cap",
+        "hdfc large cap fund",
+        "large cap direct growth",
+        "hdfc large cap fund direct growth"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "category": "large_cap"
+    },
+    {
+      "scheme_id": "hdfc_mid_cap_direct_growth",
+      "name": "HDFC Mid Cap Fund – Direct Growth",
+      "aliases": [
+        "hdfc mid cap",
+        "hdfc midcap",
+        "hdfc mid cap fund",
+        "mid cap direct growth"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "category": "mid_cap"
+    },
+    {
+      "scheme_id": "hdfc_small_cap_direct_growth",
+      "name": "HDFC Small Cap Fund – Direct Growth",
+      "aliases": [
+        "hdfc small cap",
+        "hdfc smallcap",
+        "hdfc small cap fund",
+        "small cap direct growth"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "category": "small_cap"
+    },
+    {
+      "scheme_id": "hdfc_multi_cap_direct_growth",
+      "name": "HDFC Multi Cap Fund – Direct Growth",
+      "aliases": [
+        "hdfc multi cap",
+        "hdfc multicap",
+        "hdfc multi cap fund",
+        "multi cap direct growth"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
+      "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "category": "multi_cap"
+    },
+    {
+      "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+      "name": "HDFC Silver ETF FoF – Direct Growth",
+      "aliases": [
+        "hdfc silver",
+        "hdfc silver etf",
+        "hdfc silver etf fof",
+        "silver etf fof",
+        "hdfc silver etf fund of fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
+      "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct",
+      "category": "silver_fof"
+    }
+  ],
+  "collected_at": "2026-11-29",
+  "facts_as_of": "2026-11-27"
+}

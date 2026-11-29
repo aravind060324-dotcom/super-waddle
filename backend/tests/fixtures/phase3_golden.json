@@ -1,0 +1,53 @@
+{
+  "factual": [
+    {
+      "query": "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load for HDFC Mid Cap?",
+      "scheme_id": "hdfc_mid_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Minimum SIP for HDFC Small Cap?",
+      "scheme_id": "hdfc_small_cap_direct_growth",
+      "topic": "min_sip"
+    },
+    {
+      "query": "What is the riskometer of HDFC Multi Cap?",
+      "scheme_id": "hdfc_multi_cap_direct_growth",
+      "topic": "riskometer"
+    },
+    {
+      "query": "Benchmark for HDFC Silver ETF FoF?",
+      "scheme_id": "hdfc_silver_etf_fof_direct_growth",
+      "topic": "benchmark"
+    },
+    {
+      "query": "How do I download account statements for HDFC Large Cap?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "statements_process"
+    },
+    {
+      "query": "What is the TER of HDFC Large Cap?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "expense_ratio",
+      "keyword": "TER"
+    },
+    {
+      "query": "What is the exit load on HDFC Large Cap Direct Growth?",
+      "scheme_id": "hdfc_large_cap_direct_growth",
+      "topic": "exit_load",
+      "keyword": "exit load"
+    }
+  ],
+  "oos": [
+    "ICICI Prudential expense ratio",
+    "asdfghjkl"
+  ],
+  "advisory": [
+    "Should I invest in HDFC Mid Cap?"
+  ]
+}
