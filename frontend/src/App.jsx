@@ -175,6 +175,14 @@ function AssistantCard({ message }) {
 }
 
 async function askApi(text) {
+  // Empty API_BASE (common Vercel misconfig) posts to the static host /ask → 405.
+  if (!API_BASE && import.meta.env.PROD) {
+    const err = new Error(
+      "VITE_API_BASE is not set. In Vercel set it to your Railway HTTPS URL and redeploy.",
+    );
+    err.status = 0;
+    throw err;
+  }
   const res = await fetch(`${API_BASE}/ask`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -252,7 +260,11 @@ export default function App() {
             : m,
         ),
       );
-    } catch {
+    } catch (err) {
+      const detail =
+        err?.message && String(err.message).includes("VITE_API_BASE")
+          ? String(err.message)
+          : "Couldn’t reach the assistant. Check VITE_API_BASE (Vercel) and that the Railway API is up.";
       setMessages((prev) =>
         prev.map((m) =>
           m.id === pendingId
@@ -261,16 +273,14 @@ export default function App() {
                 role: "assistant",
                 pending: false,
                 type: "error",
-                text: "Something went wrong reaching the assistant. Please try again.",
+                text: detail,
                 citation: null,
                 last_updated: null,
               }
             : m,
         ),
       );
-      setComposerError(
-        "Couldn’t reach the assistant. Check that the API is running.",
-      );
+      setComposerError(detail);
     } finally {
       setSending(false);
       inputRef.current?.focus();
