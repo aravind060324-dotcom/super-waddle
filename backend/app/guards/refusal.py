@@ -111,7 +111,7 @@ def out_of_scope_refusal(thread_id: str = "gate", reason: str | None = None) -> 
     settings = get_settings()
     base = (
         "That question is outside this assistant’s facts-only curated scheme corpus "
-        "(selected Direct Growth flagships across listed AMCs only). "
+        "(Direct Growth schemes for HDFC and the listed AMCs only). "
     )
     extra = reason or (
         "Try a factual question about expense ratio, exit load, SIP, "

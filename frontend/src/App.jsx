@@ -330,7 +330,7 @@ export default function App() {
               <span className="brand-name">Mutual Fund FAQ Assistant</span>
               <div className="brand-sub">
                 <span className="live-dot" aria-hidden="true" />
-                <span>Selected HDFC Schemes • Facts Only</span>
+                <span>Curated Direct Growth Schemes • Facts Only</span>
               </div>
             </div>
 
@@ -371,8 +371,8 @@ export default function App() {
             </div>
             <h1 className="hero-title">Mutual Fund FAQ Assistant</h1>
             <p className="hero-welcome">
-              Welcome. Ask factual questions about selected HDFC mutual fund
-              schemes. I share verified facts with a source link — never
+              Welcome. Ask factual questions about curated Direct Growth mutual
+              fund schemes. I share verified facts with a source link — never
               investment advice.
             </p>
 
@@ -381,12 +381,13 @@ export default function App() {
               <div>
                 <span className="scope-label">Scope of Schemes Covered</span>
                 <p>
-                  Direct Growth schemes:{" "}
-                  <strong>HDFC Large Cap Fund</strong>,{" "}
-                  <strong>HDFC Mid Cap Fund</strong>,{" "}
-                  <strong>HDFC Small Cap Fund</strong>,{" "}
-                  <strong>HDFC Multi Cap Fund</strong>, and{" "}
-                  <strong>HDFC Silver ETF FoF</strong>.
+                  <strong>5 HDFC</strong> Direct Growth schemes plus full Direct
+                  Growth catalogs for{" "}
+                  <strong>Carnelian</strong>, <strong>Choice</strong>,{" "}
+                  <strong>Bajaj Finserv</strong>, <strong>Navi</strong>,{" "}
+                  <strong>DSP</strong>, <strong>ABSL</strong>, <strong>UTI</strong>,{" "}
+                  <strong>Canara Robeco</strong>, <strong>WhiteOak Capital</strong>,
+                  and <strong>ITI</strong>.
                 </p>
               </div>
             </div>
@@ -490,7 +491,7 @@ export default function App() {
           <div className="footer-meta">
             <div className="footer-scope">
               <Icon name="corporate_fare" className="icon-sm teal" />
-              <span>Scope: HDFC Direct Growth Schemes</span>
+              <span>Scope: Curated Direct Growth Schemes (11 AMCs)</span>
             </div>
             <span className="footer-refusal">
               Refusal active on forward projections

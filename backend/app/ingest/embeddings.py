@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import math
 import re
 from functools import lru_cache
@@ -15,6 +16,8 @@ import httpx
 from app.config import Settings
 from app.ingest.dense import TfidfIndex
 from app.ingest.ids import normalize_ws
+
+logger = logging.getLogger(__name__)
 
 LOCAL_MINILM_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 HASHING_MODEL = "hashing_local_v1"
@@ -214,29 +217,16 @@ def _embed_batch_for_backend(
     raise ValueError(f"Unsupported neural backend: {backend}")
 
 
-def embed_children(
+def _embed_children_neural(
     children: list[dict[str, Any]],
+    texts: list[str],
+    ids: list[str],
+    *,
+    backend: str,
     settings: Settings,
     cache_path: Path,
-    batch_size: int | None = None,
+    batch: int,
 ) -> dict[str, Any]:
-    """Embed children; returns dense payload for store.py."""
-    backend = resolve_backend(settings)
-    texts = [embed_input_text(c) for c in children]
-    ids = [c["chunk_id"] for c in children]
-    batch = batch_size or getattr(settings, "embedding_batch_size", 64)
-
-    if backend == "tfidf_local":
-        tfidf = TfidfIndex()
-        tfidf.fit(texts, ids)
-        return {
-            "backend": "tfidf_local",
-            "model": "tfidf_local",
-            "metric": "cosine",
-            "dimensions": None,
-            **tfidf.to_dict(),
-        }
-
     model = _model_for_backend(backend, settings)
     cache = EmbeddingCache(cache_path)
     vectors: list[list[float] | None] = [None] * len(children)
@@ -277,6 +267,59 @@ def embed_children(
         "cache_hits": len(children) - len(to_embed_idx),
         "cache_misses": len(to_embed_idx),
     }
+
+
+def embed_children(
+    children: list[dict[str, Any]],
+    settings: Settings,
+    cache_path: Path,
+    batch_size: int | None = None,
+) -> dict[str, Any]:
+    """Embed children; returns dense payload for store.py."""
+    backend = resolve_backend(settings)
+    texts = [embed_input_text(c) for c in children]
+    ids = [c["chunk_id"] for c in children]
+    batch = batch_size or getattr(settings, "embedding_batch_size", 64)
+
+    if backend == "tfidf_local":
+        tfidf = TfidfIndex()
+        tfidf.fit(texts, ids)
+        return {
+            "backend": "tfidf_local",
+            "model": "tfidf_local",
+            "metric": "cosine",
+            "dimensions": None,
+            **tfidf.to_dict(),
+        }
+
+    try:
+        return _embed_children_neural(
+            children,
+            texts,
+            ids,
+            backend=backend,
+            settings=settings,
+            cache_path=cache_path,
+            batch=batch,
+        )
+    except Exception as exc:
+        # Rate limits / transient API failures → local dense when allowed.
+        allow = bool(getattr(settings, "allow_fallback_embeddings", True))
+        if backend == "openai" and allow:
+            logger.warning(
+                "OpenAI embed failed (%s); falling back to hashing_local",
+                exc,
+            )
+            return _embed_children_neural(
+                children,
+                texts,
+                ids,
+                backend="hashing_local",
+                settings=settings,
+                cache_path=cache_path,
+                batch=batch,
+            )
+        raise
 
 
 class DenseVectorIndex:

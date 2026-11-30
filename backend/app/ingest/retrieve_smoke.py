@@ -80,16 +80,52 @@ SMOKE_CASES = [
     ("exit load HDFC Multi Cap", "hdfc_multi_cap_direct_growth", "exit_load"),
     ("expense ratio HDFC Silver ETF", "hdfc_silver_etf_fof_direct_growth", "expense_ratio"),
     ("exit load HDFC Silver ETF FoF", "hdfc_silver_etf_fof_direct_growth", "exit_load"),
-    ("expense ratio Bajaj Finserv Flexi Cap", "bajaj_finserv_flexi_cap_fund_direct_growth", "expense_ratio"),
-    ("exit load Navi Nifty 50 Index", "navi_nifty_50_index_fund_direct_growth", "exit_load"),
-    ("expense ratio DSP Midcap", "dsp_blackrock_small_and_midcap_fund_direct_growth", "expense_ratio"),
+    (
+        "expense ratio Bajaj Finserv Flexi Cap",
+        "bajaj_finserv_flexi_cap_fund_direct_growth",
+        "expense_ratio",
+    ),
+    (
+        "exit load Navi Nifty 50 Index",
+        "navi_nifty_50_index_fund_direct_growth",
+        "exit_load",
+    ),
+    (
+        "expense ratio DSP Midcap",
+        "dsp_blackrock_small_and_midcap_fund_direct_growth",
+        "expense_ratio",
+    ),
     ("exit load UTI Flexi Cap", "uti_equity_fund_direct_growth", "exit_load"),
-    ("expense ratio Canara Robeco Large Cap", "canara_robeco_large_cap_fund_direct_growth", "expense_ratio"),
-    ("exit load WhiteOak Capital Mid Cap", "whiteoak_capital_mid_cap_fund_direct_growth", "exit_load"),
-    ("expense ratio ITI Small Cap", "iti_small_cap_fund_direct_growth", "expense_ratio"),
-    ("expense ratio Carnelian Small Cap", "carnelian_small_cap_fund_direct_growth", "expense_ratio"),
-    ("exit load Choice Large Mid Cap", "choice_large_mid_cap_fund_direct_growth", "exit_load"),
-    ("expense ratio Aditya Birla Sun Life Flexi Cap", "birla_sun_life_equity_fund_direct_growth", "expense_ratio"),
+    (
+        "expense ratio Canara Robeco Large Cap",
+        "canara_robeco_large_cap_fund_direct_growth",
+        "expense_ratio",
+    ),
+    (
+        "exit load WhiteOak Capital Mid Cap",
+        "whiteoak_capital_mid_cap_fund_direct_growth",
+        "exit_load",
+    ),
+    (
+        "expense ratio ITI Small Cap",
+        "iti_small_cap_fund_direct_growth",
+        "expense_ratio",
+    ),
+    (
+        "expense ratio Carnelian Small Cap",
+        "carnelian_small_cap_fund_direct_growth",
+        "expense_ratio",
+    ),
+    (
+        "exit load Choice Large Mid Cap",
+        "choice_large_mid_cap_fund_direct_growth",
+        "exit_load",
+    ),
+    (
+        "expense ratio Aditya Birla Sun Life Flexi Cap",
+        "birla_sun_life_equity_fund_direct_growth",
+        "expense_ratio",
+    ),
 ]
 
 
