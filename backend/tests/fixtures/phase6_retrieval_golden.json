@@ -70,6 +70,21 @@
       "query": "Benchmark for HDFC Silver ETF FoF?",
       "scheme_id": "hdfc_silver_etf_fof_direct_growth",
       "topic": "benchmark"
+    },
+    {
+      "query": "Expense ratio of Bajaj Finserv Flexi Cap Fund Direct Growth?",
+      "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load for UTI Flexi Cap Fund?",
+      "scheme_id": "uti_flexi_cap_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Expense ratio of ITI Small Cap Fund Direct Growth?",
+      "scheme_id": "iti_small_cap_direct_growth",
+      "topic": "expense_ratio"
     }
   ]
 }

@@ -3,9 +3,9 @@
   "embedding_model": "hashing_local_v1",
   "embedding_dimensions": 384,
   "embedding_metric": "cosine",
-  "child_count": 45,
-  "parent_count": 45,
+  "child_count": 135,
+  "parent_count": 135,
   "hybrid": true,
-  "cache_hits": 45,
+  "cache_hits": 135,
   "cache_misses": 0
 }

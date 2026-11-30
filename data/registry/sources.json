@@ -7,9 +7,35 @@
     "www.sebi.gov.in",
     "investor.sebi.gov.in",
     "www.camsonline.com",
-    "groww.in"
+    "groww.in",
+    "carnelianmf.com",
+    "www.carnelianmf.com",
+    "choicemf.com",
+    "www.choicemf.com",
+    "www.bajajamc.com",
+    "bajajamc.com",
+    "www.navimutualfund.com",
+    "navimutualfund.com",
+    "www.dspim.com",
+    "dspim.com",
+    "mutualfund.adityabirlacapital.com",
+    "www.adityabirlacapital.com",
+    "www.utimf.com",
+    "utimf.com",
+    "www.canararobeco.com",
+    "canararobeco.com",
+    "mf.whiteoakamc.com",
+    "www.whiteoakamc.com",
+    "whiteoakamc.com",
+    "www.itiamc.com",
+    "itiamc.com"
   ],
-  "trust_rank": ["sebi", "amfi", "amc", "seed_groww"],
+  "trust_rank": [
+    "sebi",
+    "amfi",
+    "amc",
+    "seed_groww"
+  ],
   "educational": {
     "amfi": {
       "url": "https://www.amfiindia.com/investor-corner/online-center/about-mutual-funds",
@@ -29,12 +55,12 @@
       "aliases": [
         "hdfc large cap",
         "hdfc large cap fund",
-        "large cap direct growth",
         "hdfc large cap fund direct growth"
       ],
       "seed_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
-      "category": "large_cap"
+      "category": "large_cap",
+      "amc": "HDFC Mutual Fund"
     },
     {
       "scheme_id": "hdfc_mid_cap_direct_growth",
@@ -42,12 +68,12 @@
       "aliases": [
         "hdfc mid cap",
         "hdfc midcap",
-        "hdfc mid cap fund",
-        "mid cap direct growth"
+        "hdfc mid cap fund"
       ],
       "seed_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
-      "category": "mid_cap"
+      "category": "mid_cap",
+      "amc": "HDFC Mutual Fund"
     },
     {
       "scheme_id": "hdfc_small_cap_direct_growth",
@@ -55,12 +81,12 @@
       "aliases": [
         "hdfc small cap",
         "hdfc smallcap",
-        "hdfc small cap fund",
-        "small cap direct growth"
+        "hdfc small cap fund"
       ],
       "seed_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
       "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
-      "category": "small_cap"
+      "category": "small_cap",
+      "amc": "HDFC Mutual Fund"
     },
     {
       "scheme_id": "hdfc_multi_cap_direct_growth",
@@ -68,12 +94,12 @@
       "aliases": [
         "hdfc multi cap",
         "hdfc multicap",
-        "hdfc multi cap fund",
-        "multi cap direct growth"
+        "hdfc multi cap fund"
       ],
       "seed_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
       "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
-      "category": "multi_cap"
+      "category": "multi_cap",
+      "amc": "HDFC Mutual Fund"
     },
     {
       "scheme_id": "hdfc_silver_etf_fof_direct_growth",
@@ -87,9 +113,146 @@
       ],
       "seed_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
       "amc_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct",
-      "category": "silver_fof"
+      "category": "silver_fof",
+      "amc": "HDFC Mutual Fund"
+    },
+    {
+      "scheme_id": "carnelian_small_cap_direct_growth",
+      "name": "Carnelian Small Cap Fund – Direct Growth",
+      "amc": "Carnelian Mutual Fund",
+      "aliases": [
+        "carnelian small cap",
+        "carnelian small cap fund",
+        "carnelian smallcap"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/carnelian-small-cap-fund-direct-growth",
+      "amc_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+      "category": "small_cap"
+    },
+    {
+      "scheme_id": "choice_large_mid_cap_direct_growth",
+      "name": "Choice Large & Mid Cap Fund – Direct Growth",
+      "amc": "Choice Mutual Fund",
+      "aliases": [
+        "choice large mid cap",
+        "choice large and mid cap",
+        "choice large & mid cap fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/choice-large-mid-cap-fund-direct-growth",
+      "amc_url": "https://choicemf.com/",
+      "category": "large_mid_cap"
+    },
+    {
+      "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+      "name": "Bajaj Finserv Flexi Cap Fund – Direct Growth",
+      "amc": "Bajaj Finserv Mutual Fund",
+      "aliases": [
+        "bajaj finserv flexi cap",
+        "bajaj finserv flexicap",
+        "bajaj finserv flexi cap fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/bajaj-finserv-flexi-cap-fund-direct-growth",
+      "amc_url": "https://www.bajajamc.com/",
+      "category": "flexi_cap"
+    },
+    {
+      "scheme_id": "navi_nifty_50_index_direct_growth",
+      "name": "Navi Nifty 50 Index Fund – Direct Growth",
+      "amc": "Navi Mutual Fund",
+      "aliases": [
+        "navi nifty 50",
+        "navi nifty 50 index",
+        "navi nifty 50 index fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/navi-nifty-50-index-fund-direct-growth",
+      "amc_url": "https://www.navimutualfund.com/",
+      "category": "index_large_cap"
+    },
+    {
+      "scheme_id": "dsp_mid_cap_direct_growth",
+      "name": "DSP Mid Cap Fund – Direct Growth",
+      "amc": "DSP Mutual Fund",
+      "aliases": [
+        "dsp mid cap",
+        "dsp midcap",
+        "dsp mid cap fund",
+        "dsp midcap direct"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/dsp-blackrock-small-and-midcap-fund-direct-growth",
+      "amc_url": "https://www.dspim.com/",
+      "category": "mid_cap"
+    },
+    {
+      "scheme_id": "absl_flexi_cap_direct_growth",
+      "name": "Aditya Birla Sun Life Flexi Cap Fund – Direct Growth",
+      "amc": "Aditya Birla Sun Life Mutual Fund",
+      "aliases": [
+        "absl flexi cap",
+        "aditya birla flexi cap",
+        "aditya birla sun life flexi cap",
+        "birla sun life equity fund",
+        "absl frontline equity"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/birla-sun-life-equity-fund-direct-growth",
+      "amc_url": "https://mutualfund.adityabirlacapital.com/",
+      "category": "flexi_cap"
+    },
+    {
+      "scheme_id": "uti_flexi_cap_direct_growth",
+      "name": "UTI Flexi Cap Fund – Direct Growth",
+      "amc": "UTI Mutual Fund",
+      "aliases": [
+        "uti flexi cap",
+        "uti flexicap",
+        "uti flexi cap fund",
+        "uti equity fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/uti-equity-fund-direct-growth",
+      "amc_url": "https://www.utimf.com/",
+      "category": "flexi_cap"
+    },
+    {
+      "scheme_id": "canara_robeco_large_cap_direct_growth",
+      "name": "Canara Robeco Large Cap Fund – Direct Growth",
+      "amc": "Canara Robeco Mutual Fund",
+      "aliases": [
+        "canara robeco large cap",
+        "canara robeco bluechip",
+        "canara robeco blue chip",
+        "canara robeco large cap fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/canara-robeco-large-cap-fund-direct-growth",
+      "amc_url": "https://www.canararobeco.com/",
+      "category": "large_cap"
+    },
+    {
+      "scheme_id": "whiteoak_mid_cap_direct_growth",
+      "name": "WhiteOak Capital Mid Cap Fund – Direct Growth",
+      "amc": "WhiteOak Capital Mutual Fund",
+      "aliases": [
+        "whiteoak mid cap",
+        "whiteoak capital mid cap",
+        "white oak mid cap",
+        "whiteoak midcap"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth",
+      "amc_url": "https://mf.whiteoakamc.com/",
+      "category": "mid_cap"
+    },
+    {
+      "scheme_id": "iti_small_cap_direct_growth",
+      "name": "ITI Small Cap Fund – Direct Growth",
+      "amc": "ITI Mutual Fund",
+      "aliases": [
+        "iti small cap",
+        "iti smallcap",
+        "iti small cap fund"
+      ],
+      "seed_url": "https://groww.in/mutual-funds/iti-small-cap-fund-direct-growth",
+      "amc_url": "https://www.itiamc.com/",
+      "category": "small_cap"
     }
   ],
-  "collected_at": "2026-11-29",
-  "facts_as_of": "2026-11-27"
+  "collected_at": "2026-11-30",
+  "facts_as_of": "2026-11-30"
 }

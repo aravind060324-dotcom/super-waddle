@@ -29,8 +29,8 @@ def educational_citation(prefer: str = "amfi") -> Citation:
 
 
 def detect_scheme_id(text: str) -> str | None:
+    """Resolve scheme_id from registry aliases; prefer longer matches."""
     q = text.lower()
-    # Prefer longer aliases first
     candidates: list[tuple[int, str]] = []
     for scheme in load_registry().get("schemes", []):
         aliases = [scheme.get("name", "")] + list(scheme.get("aliases", []))
@@ -39,21 +39,22 @@ def detect_scheme_id(text: str) -> str | None:
             if a and a in q:
                 candidates.append((len(a), scheme["scheme_id"]))
     if not candidates:
-        # Heuristic tokens
-        mapping = [
-            ("silver", "hdfc_silver_etf_fof_direct_growth"),
-            ("multi cap", "hdfc_multi_cap_direct_growth"),
-            ("multicap", "hdfc_multi_cap_direct_growth"),
-            ("small cap", "hdfc_small_cap_direct_growth"),
-            ("smallcap", "hdfc_small_cap_direct_growth"),
-            ("mid cap", "hdfc_mid_cap_direct_growth"),
-            ("midcap", "hdfc_mid_cap_direct_growth"),
-            ("large cap", "hdfc_large_cap_direct_growth"),
-            ("largecap", "hdfc_large_cap_direct_growth"),
-        ]
-        for key, sid in mapping:
-            if key in q and "hdfc" in q:
-                return sid
+        # HDFC-only short heuristics when the AMC name is present
+        if "hdfc" in q:
+            mapping = [
+                ("silver", "hdfc_silver_etf_fof_direct_growth"),
+                ("multi cap", "hdfc_multi_cap_direct_growth"),
+                ("multicap", "hdfc_multi_cap_direct_growth"),
+                ("small cap", "hdfc_small_cap_direct_growth"),
+                ("smallcap", "hdfc_small_cap_direct_growth"),
+                ("mid cap", "hdfc_mid_cap_direct_growth"),
+                ("midcap", "hdfc_mid_cap_direct_growth"),
+                ("large cap", "hdfc_large_cap_direct_growth"),
+                ("largecap", "hdfc_large_cap_direct_growth"),
+            ]
+            for key, sid in mapping:
+                if key in q:
+                    return sid
         return None
     candidates.sort(reverse=True)
     return candidates[0][1]
@@ -70,14 +71,8 @@ def factsheet_for_scheme(scheme_id: str | None) -> tuple[Citation, str | None]:
                     Citation(url=s["amc_url"], label=f"{s['name']} — AMC page"),
                     as_of,
                 )
-    # Default: HDFC fund home / large cap as generic official landing
-    return (
-        Citation(
-            url="https://www.hdfcfund.com/",
-            label="HDFC Mutual Fund — official site",
-        ),
-        as_of,
-    )
+    edu = educational_citation("amfi")
+    return (edu, as_of)
 
 
 def privacy_refusal(thread_id: str = "gate") -> ResponsePayload:
@@ -115,8 +110,8 @@ def advisory_refusal(thread_id: str = "gate") -> ResponsePayload:
 def out_of_scope_refusal(thread_id: str = "gate", reason: str | None = None) -> ResponsePayload:
     settings = get_settings()
     base = (
-        "That question is outside this assistant’s facts-only HDFC scheme corpus "
-        "(selected Direct Growth schemes only). "
+        "That question is outside this assistant’s facts-only curated scheme corpus "
+        "(selected Direct Growth flagships across listed AMCs only). "
     )
     extra = reason or (
         "Try a factual question about expense ratio, exit load, SIP, "

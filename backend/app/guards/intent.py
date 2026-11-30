@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import re
 from enum import StrEnum
+from functools import lru_cache
+
+from app.guards.refusal import load_registry
 
 
 class Intent(StrEnum):
@@ -57,26 +60,53 @@ _FACTUAL = re.compile(
     re.I,
 )
 
+# AMCs / houses not in the curated corpus (still refuse as out of scope).
 _OTHER_AMC = re.compile(
     r"\b("
     r"sbi\s+(?:mutual\s+fund|bluechip|magnum)|"
     r"icici\s+prudential|nippon\s+india|axis\s+mutual|"
-    r"kotak\s+mutual|uti\s+mutual|aditya\s+birla|"
+    r"kotak\s+mutual|"
     r"mirae|parag\s+parikh|ppfas|motilal\s+oswal|"
-    r"tata\s+mutual|dsp\s+mutual|franklin\s+templeton"
+    r"tata\s+mutual|franklin\s+templeton|"
+    r"quant\s+mutual|edelweiss|invesco|hsbc\s+mutual"
     r")\b",
     re.I,
 )
 
-_IN_CORPUS_SCHEME = re.compile(
-    r"\b("
-    r"hdfc\s+large\s+cap|hdfc\s+mid\s+cap|hdfc\s+midcap|"
-    r"hdfc\s+small\s+cap|hdfc\s+smallcap|"
-    r"hdfc\s+multi\s+cap|hdfc\s+multicap|"
-    r"hdfc\s+silver|silver\s+etf\s+fof"
-    r")\b",
-    re.I,
-)
+
+def _escape_alias(alias: str) -> str:
+    parts = [re.escape(p) for p in alias.lower().split() if p]
+    return r"\s+".join(parts) if parts else ""
+
+
+@lru_cache
+def _in_corpus_scheme_re() -> re.Pattern[str]:
+    """Build scheme mention regex from registry aliases (longest aliases first)."""
+    aliases: list[str] = []
+    for scheme in load_registry().get("schemes", []):
+        aliases.append(str(scheme.get("name") or ""))
+        aliases.extend(str(a) for a in scheme.get("aliases") or [])
+        amc = str(scheme.get("amc") or "").strip()
+        if amc:
+            aliases.append(amc)
+    # Dedupe; require meaningful length to avoid common-word false positives (e.g. "choice")
+    uniq = sorted(
+        {
+            a.strip().lower()
+            for a in aliases
+            if a and len(a.strip()) >= 6
+        },
+        key=len,
+        reverse=True,
+    )
+    parts = [_escape_alias(a) for a in uniq if _escape_alias(a)]
+    if not parts:
+        parts = [r"hdfc"]
+    return re.compile(r"\b(" + r"|".join(parts) + r")\b", re.I)
+
+
+def in_corpus_scheme(text: str) -> bool:
+    return bool(_in_corpus_scheme_re().search(text or ""))
 
 
 def classify_intent(text: str) -> Intent:
@@ -91,14 +121,14 @@ def classify_intent(text: str) -> Intent:
     if _PERFORMANCE.search(q):
         return Intent.PERFORMANCE
 
-    if _OTHER_AMC.search(q) and not _IN_CORPUS_SCHEME.search(q):
+    if _OTHER_AMC.search(q) and not in_corpus_scheme(q):
         return Intent.OUT_OF_SCOPE
 
     if _FACTUAL.search(q):
         return Intent.FACTUAL
 
     # Scheme mentioned without clear topic → still treat as factual candidate for Phase 3
-    if _IN_CORPUS_SCHEME.search(q):
+    if in_corpus_scheme(q):
         return Intent.FACTUAL
 
     # Non-MF / gibberish / unknown

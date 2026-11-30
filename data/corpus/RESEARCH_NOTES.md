@@ -50,3 +50,16 @@ Shared research doc: `raw/_shared_statements_amfi.md` → CAMS / AMC / MF Centra
 | Forced split + overlap | `force_split_with_overlap` |
 | Parent–child | `sections_to_chunks` / `_emit` |
 | Trust dedupe | `chunker.dedupe_authoritative` |
+
+## Flagship expansion (2026-11-30)
+
+Added one Direct Growth flagship for each Groww AMC listing in the updated problem statement,
+keeping the original five HDFC schemes. Facts curated primarily from Groww Direct Growth pages
+(`source_trust: seed_groww`) with AMC landing URLs for citations/performance links.
+
+### Flagship swaps vs plan defaults
+
+- **Carnelian Mutual Fund**: Default Carnelian Shift Strategy is a PMS, not an MF; used Carnelian Small Cap Fund Direct Growth instead.
+- **Choice Mutual Fund**: No Choice Equity Fund on Groww; used Choice Large & Mid Cap Fund Direct Growth (flagship equity).
+- **Aditya Birla Sun Life Mutual Fund**: Frontline Equity not listed as Direct Growth on Groww; used ABSL Flexi Cap Fund (legacy Birla Sun Life Equity Fund seed URL).
+- **Canara Robeco Mutual Fund**: Bluechip Equity naming on Groww maps to Canara Robeco Large Cap Fund Direct Growth.

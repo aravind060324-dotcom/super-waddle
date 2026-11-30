@@ -41,6 +41,21 @@
       "scheme_id": "hdfc_large_cap_direct_growth",
       "topic": "exit_load",
       "keyword": "exit load"
+    },
+    {
+      "query": "What is the expense ratio of Bajaj Finserv Flexi Cap Fund Direct Growth?",
+      "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+      "topic": "expense_ratio"
+    },
+    {
+      "query": "Exit load for Navi Nifty 50 Index Fund?",
+      "scheme_id": "navi_nifty_50_index_direct_growth",
+      "topic": "exit_load"
+    },
+    {
+      "query": "Minimum SIP for DSP Mid Cap?",
+      "scheme_id": "dsp_mid_cap_direct_growth",
+      "topic": "min_sip"
     }
   ],
   "oos": [

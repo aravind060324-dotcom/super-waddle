@@ -22,12 +22,12 @@ const EXAMPLES = [
   },
   {
     label: "Exit Load & Redemption",
-    prompt: "What is the exit load for HDFC Mid Cap Fund Direct Growth?",
+    prompt: "What is the exit load for Bajaj Finserv Flexi Cap Fund Direct Growth?",
   },
   {
     label: "SIP Thresholds",
     prompt:
-      "What is the minimum SIP amount for HDFC Small Cap Fund Direct Growth?",
+      "What is the minimum SIP amount for Navi Nifty 50 Index Fund Direct Growth?",
   },
 ];
 

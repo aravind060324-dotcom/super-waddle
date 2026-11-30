@@ -22,6 +22,17 @@ https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth
 https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth 
 https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth 
 https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth 
+https://groww.in/mutual-funds/amc/carnelian-mutual-funds
+https://groww.in/mutual-funds/amc/choice-mutual-funds
+https://groww.in/mutual-funds/amc/bajaj-finserv-mutual-funds
+https://groww.in/mutual-funds/amc/navi-mutual-funds
+https://groww.in/mutual-funds/amc/dsp-mutual-funds
+https://groww.in/mutual-funds/amc/aditya-birla-sun-life-mutual-funds
+https://groww.in/mutual-funds/amc/uti-mutual-funds
+https://groww.in/mutual-funds/amc/canara-robeco-mutual-funds
+https://groww.in/mutual-funds/amc/whiteoak-capital-mutual-funds
+https://groww.in/mutual-funds/amc/iti-mutual-funds
+
 
 2. FAQ Assistant Requirements
 The assistant must:

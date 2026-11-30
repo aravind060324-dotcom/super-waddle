@@ -3,11 +3,11 @@
   "errors": [],
   "warnings": [],
   "stats": {
-    "child_count": 45,
-    "parent_count": 45,
-    "factual_count": 40,
+    "child_count": 135,
+    "parent_count": 135,
+    "factual_count": 120,
     "dup_chunk_ids": 0,
-    "avg_child_tokens": 90.5,
+    "avg_child_tokens": 89.7,
     "token_band_ratio": 1.0,
     "orphan_parents": 0
   },
@@ -61,12 +61,112 @@
       "riskometer": true,
       "benchmark": true,
       "statements_process": true
+    },
+    "carnelian_small_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "choice_large_mid_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_flexi_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_50_index_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_mid_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "absl_flexi_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_flexi_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_large_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_mid_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_small_cap_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
     }
   },
   "smoke": {
     "ok": true,
-    "passed": 10,
-    "total": 10,
+    "passed": 20,
+    "total": 20,
     "cases": [
       {
         "query": "expense ratio HDFC Large Cap",
@@ -185,6 +285,126 @@
             "topic": "exit_load",
             "score": 0.03278688524590164,
             "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio Bajaj Finserv Flexi Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.bajajamc.com/"
+          }
+        ]
+      },
+      {
+        "query": "exit load Navi Nifty 50 Index",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "navi_nifty_50_index_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.navimutualfund.com/"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio DSP Mid Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "dsp_mid_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.dspim.com/"
+          }
+        ]
+      },
+      {
+        "query": "exit load UTI Flexi Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "uti_flexi_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.utimf.com/"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio Canara Robeco Large Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "canara_robeco_large_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.canararobeco.com/"
+          }
+        ]
+      },
+      {
+        "query": "exit load WhiteOak Capital Mid Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "whiteoak_mid_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://mf.whiteoakamc.com/"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio ITI Small Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "iti_small_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://www.itiamc.com/"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio Carnelian Small Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "carnelian_small_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://carnelianmf.com/funds/carnelian-small-cap"
+          }
+        ]
+      },
+      {
+        "query": "exit load Choice Large Mid Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "choice_large_mid_cap_direct_growth",
+            "topic": "exit_load",
+            "score": 0.03278688524590164,
+            "source_url": "https://choicemf.com/"
+          }
+        ]
+      },
+      {
+        "query": "expense ratio Aditya Birla Sun Life Flexi Cap",
+        "ok": true,
+        "top": [
+          {
+            "scheme_id": "absl_flexi_cap_direct_growth",
+            "topic": "expense_ratio",
+            "score": 0.03278688524590164,
+            "source_url": "https://mutualfund.adityabirlacapital.com/"
           }
         ]
       }

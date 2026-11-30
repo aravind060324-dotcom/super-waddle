@@ -95,7 +95,8 @@ def extractive_answer(ctx: ExpandedContext, question: str) -> str:
 
     # Ensure scheme/topic framing in first sentence if missing
     first = keep[0]
-    if scheme and scheme.split()[0] not in first.lower() and "hdfc" not in first.lower():
+    scheme_token = (scheme.split()[0].lower() if scheme else "")
+    if scheme and scheme_token and scheme_token not in first.lower():
         first = f"For {scheme}: {first}"
         keep[0] = first
 

@@ -6,7 +6,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "statements_process",
@@ -26,8 +25,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "statements_process",
     "text": "Account statements and capital gains reports. Statements. Investors can typically download mutual fund account statements and capital gains reports through official channels only: the HDFC Mutual Fund website or app (hdfcfund.com Investor Services), the registrar CAMS online portal, or MF Central. Use the scheme folio number and OTP or login credentials only on those official sites. This FAQ assistant never collects PAN, Aadhaar, account numbers, OTPs, email addresses, or phone numbers. If you need educational background on mutual funds, see AMFI investor resources and the SEBI investor website.",
@@ -46,8 +44,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "statements_process",
     "text": "Account statements and capital gains reports. Statements. Investors can typically download mutual fund account statements and capital gains reports through official channels only: the HDFC Mutual Fund website or app (hdfcfund.com Investor Services), the registrar CAMS online portal, or MF Central. Use the scheme folio number and OTP or login credentials only on those official sites. This FAQ assistant never collects PAN, Aadhaar, account numbers, OTPs, email addresses, or phone numbers. If you need educational background on mutual funds, see AMFI investor resources and the SEBI investor website.",
@@ -66,8 +63,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "statements_process",
     "text": "Account statements and capital gains reports. Statements. Investors can typically download mutual fund account statements and capital gains reports through official channels only: the HDFC Mutual Fund website or app (hdfcfund.com Investor Services), the registrar CAMS online portal, or MF Central. Use the scheme folio number and OTP or login credentials only on those official sites. This FAQ assistant never collects PAN, Aadhaar, account numbers, OTPs, email addresses, or phone numbers. If you need educational background on mutual funds, see AMFI investor resources and the SEBI investor website.",
@@ -101,13 +97,1074 @@
     "is_performance_only": false
   },
   {
+    "chunk_id": "886787d65ae122449abab5b1ff4e6f60366f173970b7db66930435d4f5e1f20e",
+    "parent_id": "9ddccb8603c9eea915821281f06d1c977335fd9e07430155ae67c1d5ebe659c4",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.89% This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "425e0eeb99dc37917f553e0c3a8bd4607e588b7df18fbed7619fb0206da46978",
+    "parent_id": "348366b0f932f9f62ad7e9f7622b13d73f1a956fae1c327f0708cce1324c0c75",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% if redeemed within 90 days This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "7a7687a5a939bdf7e8d1024f5af3847e293a5838b3da7602de46b0c86b5cad1a",
+    "parent_id": "1669eed26a2f67a0ef5e044adbb1dda5fd999dbe524832ba9e114607211ce0ee",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹100 This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "db1ad2889dea6830c2c8751206472d91b336437225ac1124bfbb37c4117820a1",
+    "parent_id": "fb702d32e612df8bec633ddeb239e6f8dee250c4128d5e681c090c2847e63cd4",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹100 This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 83,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c4c653bce1ba40ab5cdebbbfaa81cc4cd87bb4fc1e2ef18c93a67ee67c353678",
+    "parent_id": "213be9db163199be3f46f579c6c264a43a4fad8b8076d51901379789fd2e41bc",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "a1c7db6631281e00a753a47d3017317c783ae600176fb3f7e6d568f5d5a03c46",
+    "parent_id": "14cc35dff9423c15fcc0907b918ec559353ad520876aeb814d097564a00b8579",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY 500 TRI This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "76dbdfcde4d586af0b8fc5e6fea7ef96dbc52d227f98d31cfdac9fec024c551f",
+    "parent_id": "1f7d52620550d0d1574c4ee9a6759914dc57c4a0be553aafe97baa84ee83f085",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "391809d2f26c29b2d8d775e670b8bea5a4728786e542f3a654a347d2b5bdaa89",
+    "parent_id": "8badb215d20a0e3eade0d70a053b018932a22ba5b2d5f39154a23155fa3c966a",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "8eb912aa0d047d70345d17ee3eb0060ff7c437218d101b9f4579e6e191aaa56a",
+    "parent_id": "524279172076578d6a1893920149e8a1e90cd94e9a58e1e1e290c3380c5db2dc",
+    "scheme_id": "absl_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "absl flexi cap",
+      "aditya birla flexi cap",
+      "aditya birla sun life flexi cap",
+      "birla sun life equity fund",
+      "absl frontline equity"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹100 Minimum Lump Sum Minimum application amount for lumpsum investment ₹100 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY 500 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Aditya Birla Sun Life Flexi Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://mutualfund.adityabirlacapital.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 115,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c0c03847bb1eb825fbb831fb1a246c598f87bead641f771e3ce52d09f953ca6b",
+    "parent_id": "62e1c5cec6fdbcd34c300a1bc171b4f774c9d8bd760c22fd685f6ca8f9bd8d5e",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 1.02% This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "cdbe0aa27641984d94b10f7a6d5cd58f0fba3a49afedd7975cc0b4457ddef46a",
+    "parent_id": "3fa92cdf3c88b3b9c2502dc6bfae8277e2d0e235eaf3531e9e3a781a4249ac9c",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% on units in excess of 10% of investment if redeemed within 6 months This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "5d65874814f41b0beca442b01de332feae86e26b0cc5924447b4e418e695e40b",
+    "parent_id": "d61974fdacb12263c016c6b438904e3d38bdd99ba0b2ec05349341089f9e1701",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹500 This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "d309948f5579c77ce86e500912286b31f840d464299d4b6f45cd4ca29eeba57a",
+    "parent_id": "e27bab30c8392da5c8ea3f73a9f0b0ccc99f9dad36697c4f3243926c1be5e256",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹500 This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "4737c1917d09798569895f8db1580b9359e0cb8780daff458f59a28bcda2d0df",
+    "parent_id": "1c795d92dd6a01d9a3f4ec87ed6828cd12ece6eae650aa16741730e14ddad350",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "d3d8f5e2a1f27ba786cbf3b3e8899c7ff868e5018dbb974d9450eba151e45add",
+    "parent_id": "3c03cbb6886c9425240f8f4635a3b56696d21011774e7f236a5d8de91789940f",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. BSE 500 TRI This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "5758bbc1576f2d9d4ffce33cf03194f4aa1aa10fffb56d3be670a0ef5e143d26",
+    "parent_id": "f18a58ec95b9452259b0ffff7c6c2315b3c5099918b68da0468f331ecae37d5c",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "d2cb5c4f3a7a63df2ddfcf625cb8aae15b1335e140400bf19b05bea85df672c9",
+    "parent_id": "29bb424c7965b253691a0edb0e48baaf0261203add4d7f5ab197635704cc450b",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3e2711db93648d743461d1a5eb03df1a9b9b0afcfa640346feb6d81c2e6c7513",
+    "parent_id": "3f1a49f5f90402a7fd9a0036fdd207540e9f80b59a33129389ef7e733cd4856a",
+    "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "bajaj finserv flexi cap",
+      "bajaj finserv flexicap",
+      "bajaj finserv flexi cap fund"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹500 Minimum Lump Sum Minimum application amount for lumpsum investment ₹500 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark BSE 500 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Bajaj Finserv Flexi Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.bajajamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 113,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "24bc68445cd394c095b0da4202d5fb31f5d1f16a401bb176b89151f584297f6e",
+    "parent_id": "4c0207f5d52d4879002f2c8a339ad75f502c6fc2680b0cffd27f80ff55752cc5",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.62% This factual note for Canara Robeco Large Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "8115d7a98b0b4aef660361df42bce16df4d3a878cd5c23c8c061240e03f14049",
+    "parent_id": "e97fc4ceee1187d1d10b6c061e3436d11cbd8caa5d22e26ec00e4716c28d44db",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% if redeemed within 1 year This factual note for Canara Robeco Large Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "53719291e3e061092aedc8f00f407a46253d99724d54423e5cd3b935167f0ce6",
+    "parent_id": "9c1467870d2c366d770579f8ea8b3712d88182203399c94fff9818f7fd9f1af9",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹100 This factual note for Canara Robeco Large Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "dd8631808d6b8ddf7334dd804078f26cfe8f07fe2aaebd34abd3210d12afb5f6",
+    "parent_id": "899f1c9f5c25dadeb200f2737c839853ce66647d0d9f3420d4c43af25fad7493",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹100 This factual note for Canara Robeco Large Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "ec662131623efb9c83426b7679c28a49128df2baaaef213b43c501535c402da2",
+    "parent_id": "12015cb79def72bda381c07be404966629aefd4e566b162c100be44692ed81e3",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Canara Robeco Large Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "a5df2611a04919bcb5236e296ad4d71ebf10fc6aa12eff62757357999ea97a0b",
+    "parent_id": "19461a06c8b6c876ab8ea5f3a6026d82150fa51b80c8552b8bd7c9c4442d988e",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. BSE 100 TRI This factual note for Canara Robeco Large Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "dd4377eb6a34707513473b33f42c97b80e915e234f5aded22d7e06daec7eb6a0",
+    "parent_id": "d5001fb0c43cec37b6ee411a4df4bc0f70d995aed1d2fc4a5071984d1985a793",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Canara Robeco Large Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "54ce8c5eb7257ee303b1a6a301998e386cad5b0adc059620267a12a2bb389239",
+    "parent_id": "35663dacf4148c09847bd12c04f3a0e93333eabc008724fdefdd4bc14f979be7",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Canara Robeco Large Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "98d2a64a62225d2d7c79135289d4d6ccbb67ae8487b425f576d5abb17a80b37e",
+    "parent_id": "7b08d407ea3c496f3f8ea80d617d760b834a320426882504636ff618c66f2329",
+    "scheme_id": "canara_robeco_large_cap_direct_growth",
+    "scheme_aliases": [
+      "canara robeco large cap",
+      "canara robeco bluechip",
+      "canara robeco blue chip",
+      "canara robeco large cap fund"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹100 Minimum Lump Sum Minimum application amount for lumpsum investment ₹100 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark BSE 100 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Canara Robeco Large Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.canararobeco.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 113,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3538a171d993e58d78a29e08f3f4f0f1c259c23ee210210f9466e1c491ca8d4d",
+    "parent_id": "d20e990478210244c0810c8bc6d1251da69c233259b549e770e4567e527b7e94",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.94% This factual note for Carnelian Small Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "01ab8d4da52bcd4dce3c6a378c64e4006232a00ab833691fcf18d3b4b2138577",
+    "parent_id": "576b7510bb9a87daf79fde2461ca8e73f517f1fe6f2e873eabd64c966600bea9",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% if redeemed within 365 days This factual note for Carnelian Small Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "e508e22617c8835881fe2c7f2e160242b1921ed16241bb2a88e5de0bfe62b95f",
+    "parent_id": "6e6a5cf551eff38cf03fc94f2a684f5e9afdeb10f41d8b00a74325a65b25371b",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹500 This factual note for Carnelian Small Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "bdba4465817465dd8f7acabd5c26183cb99d19c64ca4f2a5c315483aa028f84e",
+    "parent_id": "d8e3ea91098d35bc9c4aca80b6b49d742c927947f763a16233b476cd001e4635",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹500 This factual note for Carnelian Small Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3b16a4a71c817fa45e3e1d9766c748658d844b1b004d453f50b9ab1f5dfb073b",
+    "parent_id": "1ead485c6d8c7f96bed7a9bb17e498528778b389dd5723beb16f3e6c8f7c5a37",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Carnelian Small Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "1a9cbe3b7e31e6a17c4bfdba2011ef542d4540b09d0c2fa04d84ae231bd10483",
+    "parent_id": "56d83830d7a5612f61b888eaed1e65c28e3ee33ade8e68ce83a289300825fa34",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY Smallcap 250 TRI This factual note for Carnelian Small Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "8618df1a76e5f518496df7cdedac44879788e0713b95973bbce5acf1e4d04830",
+    "parent_id": "95a86c6824ec82586e6b35c7f235e0e7f650b3d762933f926d59855a90b58fe3",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Carnelian Small Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "9184d3cfd4827cc4c63a09abaf3a117ceed367d6c9c612af58e53d9eda84ecae",
+    "parent_id": "06955371bb1643ed15cad43cdf3f728e97395bb813f19c8fcb8c36f3b62d69bc",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Carnelian Small Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "57831c1eb8ab167f73b5f550644de3c87c016b8c1c988c340e6cbd07dfa89456",
+    "parent_id": "0b0cc123a16a74ca1c355ee95e70013942f25d9cd7b87f343d8e53c059c8877e",
+    "scheme_id": "carnelian_small_cap_direct_growth",
+    "scheme_aliases": [
+      "carnelian small cap",
+      "carnelian small cap fund",
+      "carnelian smallcap"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹500 Minimum Lump Sum Minimum application amount for lumpsum investment ₹500 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY Smallcap 250 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Carnelian Small Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://carnelianmf.com/funds/carnelian-small-cap",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 113,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "9d17c3aa8eb0db67ec02c8070fee1ea662cf0ca0e68baac683ef33eea4d108fd",
+    "parent_id": "18a8a4aa8f40d16b50dc987c1e25ee15426ea101ae19c84a6578fd4a4a675632",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.73% This factual note for Choice Large & Mid Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "d753cf2f30621cd7a7cf7b37a8120efb55b00cb77b80dde60f5a48e06798d2b7",
+    "parent_id": "cc15226c227a14a8b5d039701bba649e2ff9789ea3df8bf53ddc199c6ce8f09e",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% if redeemed within 365 days This factual note for Choice Large & Mid Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "2e3710ab62fd3d80c67d8b726431bc420717c7e56e28defe3ea1446d17ea63c5",
+    "parent_id": "13923c5878e3cf0e08cbf13132ae848c0810227e709be5ea26e2dd2da84b83f5",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹500 This factual note for Choice Large & Mid Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "670ff628b9bb190fd135bfe8a754ab09b71944a5a2d84d581f9bde5fa3267552",
+    "parent_id": "40bdce5f86b90146e1087535d1f87d32e166c087e7ff8ae6298e6fe321fcb281",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹1,000 This factual note for Choice Large & Mid Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 82,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "2da2ddb0609efc3ddcf6d78b7a29a9eed4b5500fca780ef59e51c19dc82c4fda",
+    "parent_id": "a3133ece0b99f0b832ff54f6054fde32ca80c056dba37567d19391a2c766b533",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Choice Large & Mid Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "36eb951cd8b02b2f27c8e22f0dcf4e3cc5a50979c67967328de9f26cabd80190",
+    "parent_id": "84f4d6aede50ea0cc373ae22034741b804227f460f67cd2390529b6de08d00c6",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY Large Midcap 250 TRI This factual note for Choice Large & Mid Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c582b184451fe64588f7120fa6b11b1180de923931898613c6ae236c0f1e9696",
+    "parent_id": "7921252993d2b22c9915b22b7c118393a5be1a484620eee5bc16b55eb1fddeb6",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Choice Large & Mid Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "6b3137aeee126cb48d3c0e6e9bf65a83e1a24f3d91d98db15b54153e94d699af",
+    "parent_id": "0d6b996bd37cc34292dfd49eaee7e16f056576989c16433714c3e4629f701ef4",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Choice Large & Mid Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "b3f8dddd56d9184e05cb313432d59d426003aa764ecd9ec092ac17eebe2ef153",
+    "parent_id": "44e02bcf213a05cda3fc6f40c53e1075b6b90de76ce750ad3ccdaa693f301ae9",
+    "scheme_id": "choice_large_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "choice large mid cap",
+      "choice large and mid cap",
+      "choice large & mid cap fund"
+    ],
+    "topic": "riskometer",
+    "text": "₹500 Minimum Lump Sum Minimum application amount for lumpsum investment ₹1,000 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY Large Midcap 250 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Choice Large & Mid Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://choicemf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 115,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "6cecb81be7a2e97a0f9649ee8a7489a0b5e562052a5987694e5b9320785c4dbc",
+    "parent_id": "75dfbfcef96d2e2de51435746ee686f5f90b4fd7114bb8cdb718604ebb79eb1c",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.83% This factual note for DSP Mid Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c93224f0b2d6a074eaac7e92e39cd9d9960c7cf4343b255c149e4ca0015f74ee",
+    "parent_id": "99dfefaa975baa9348022b211e69765216e06d645c5d2c3edb5e5a0a91f660d4",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% if redeemed within 12 months This factual note for DSP Mid Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3f7cdcb06af41fa1fc89bfe80e38d541159f1610a01c83f11d5b0e153a698c0f",
+    "parent_id": "d167d051e701ddb7f9724f8848cc5aed5a219e9a419318e071d6777f4730490d",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹100 This factual note for DSP Mid Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3c6a01b48f637da0dfe69c06c00b5f4764b35b938fbe7624a634a5188e11e88c",
+    "parent_id": "3e4f0e0379d762ddfb82c2e45d91afcb9dab6f89ecf10d4fd6a1ef193a233e2e",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹100 This factual note for DSP Mid Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "7e8bf73e1cb207b17f2327e91d0bfb7ba46a3ca1ae8a000861f16f969d3c3298",
+    "parent_id": "2cb09d2e5bdc8fa78347e6c4f52a50ee442ee9155c226beb9b70590db75b7aed",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for DSP Mid Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "8ffcced03fd0de2d6d7271de7a57a06aeda4adc277cef1270d394315e60c4d15",
+    "parent_id": "dfee4475d8d91bbea46d4d7aa000f65ec712b167052f958e720e6bb164eeb876",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY Midcap 150 TRI This factual note for DSP Mid Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "d4e1fe9b9f9cdb47ca52a194ec24df40cefdf9d1adde2fed49637e5c8500117b",
+    "parent_id": "21068242db5af76821d13f74306519d6739f1d334ed7983e3f96e55b85273256",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for DSP Mid Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "335ac7002cb1f5a9c575500111ff021e1c1739679b0922bf117ae2c41d055de4",
+    "parent_id": "35d89d237b47fc8b59351a99293a08ba2673743e46bc6feae7a17be7cd965272",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for DSP Mid Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c89d39e3c8253b9604242dcd2b062839c6671ec7ab5df3c3be4dd9442b62702b",
+    "parent_id": "3c29c1bbb0bed061db57d075e14cf29776cfefe28a7da394f1ed1af99cff1b8e",
+    "scheme_id": "dsp_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "dsp mid cap",
+      "dsp midcap",
+      "dsp mid cap fund",
+      "dsp midcap direct"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹100 Minimum Lump Sum Minimum application amount for lumpsum investment ₹100 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY Midcap 150 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for DSP Mid Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.dspim.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 113,
+    "is_performance_only": false
+  },
+  {
     "chunk_id": "2ec5d4aede2bed2eee44058432aad3b209d00567e2d09f029ab6e65a82b5010d",
     "parent_id": "b045d460adeb7635fcf9f0c33adbc804a3ef164ab69ccba32098c7958030b975",
     "scheme_id": "hdfc_large_cap_direct_growth",
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "expense_ratio",
@@ -127,7 +1184,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "exit_load",
@@ -147,7 +1203,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "min_sip",
@@ -167,7 +1222,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "min_lump_sum",
@@ -187,7 +1241,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "elss_lock_in",
@@ -207,7 +1260,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "benchmark",
@@ -227,7 +1279,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "performance_factsheet",
@@ -247,7 +1298,6 @@
     "scheme_aliases": [
       "hdfc large cap",
       "hdfc large cap fund",
-      "large cap direct growth",
       "hdfc large cap fund direct growth"
     ],
     "topic": "riskometer",
@@ -267,8 +1317,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "expense_ratio",
     "text": "Expense Ratio. Total Expense Ratio (TER) Including Additional Expenses and Goods and Service Tax on Management Fees, if any. 0.73 This factual note for HDFC Mid Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -287,8 +1336,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "exit_load",
     "text": "Exit Load. In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment. This factual note for HDFC Mid Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -307,8 +1355,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "min_sip",
     "text": "Minimum SIP. Min SIP ₹ 100 FAQ: SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹100. Any additional purchase must have a minimum amount of ₹100. This factual note for HDFC Mid Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -327,8 +1374,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "min_lump_sum",
     "text": "Minimum Lump Sum. Minimum application amount being ₹100. Any additional purchase must have a minimum amount of ₹100. This factual note for HDFC Mid Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -347,8 +1393,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "elss_lock_in",
     "text": "Lock-in. Lock-in period NA Example: Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in. This mid-cap scheme lock-in is NA. This factual note for HDFC Mid Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -367,8 +1412,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "benchmark",
     "text": "Benchmark. NIFTY Midcap 150 Index (Total Returns Index) This factual note for HDFC Mid Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -387,8 +1431,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "performance_factsheet",
     "text": "Returns. Past performance may or may not be sustained in future and is not a guarantee of any future returns. | Scheme Returns (%) | | Benchmark Returns (%) | This block is performance-only and not used for factual FAQ answers. This factual note for HDFC Mid Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -407,8 +1450,7 @@
     "scheme_aliases": [
       "hdfc mid cap",
       "hdfc midcap",
-      "hdfc mid cap fund",
-      "mid cap direct growth"
+      "hdfc mid cap fund"
     ],
     "topic": "riskometer",
     "text": "eriod NA Example: Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in. This mid-cap scheme lock-in is NA. Riskometer Riskometer Very High Benchmark NIFTY Midcap 150 Index (Total Returns Index) Returns Past performance may or may not be sustained in future and is not a guarantee of any future returns. | Scheme Returns (%) | | Benchmark Returns (%) | Statements Use official HDFC AMC / CAMS / MF Central channels to download statements. Do not share PAN or OTP with unofficial assistants.",
@@ -427,8 +1469,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "expense_ratio",
     "text": "Expense Ratio. Total Expense Ratio (TER) Including Additional Expenses and Goods and Service Tax on Management Fees, if any. 0.95 This factual note for HDFC Multi Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -447,8 +1488,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "exit_load",
     "text": "Exit Load. In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment. This factual note for HDFC Multi Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -467,8 +1507,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "min_sip",
     "text": "Minimum SIP. Min SIP ₹ 100 This factual note for HDFC Multi Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -487,8 +1526,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "min_lump_sum",
     "text": "Minimum Lump Sum. Minimum lumpsum investment for Direct Growth is listed as ₹100 on Groww seed page; confirm on AMC application materials for subsequent purchases. This factual note for HDFC Multi Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -507,8 +1545,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "elss_lock_in",
     "text": "Lock-in. Lock-in period NA Not an ELSS scheme. This factual note for HDFC Multi Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -527,8 +1564,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "benchmark",
     "text": "Benchmark. NIFTY500 MultiCap 50:25:25 (TRI) This factual note for HDFC Multi Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -547,8 +1583,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "performance_factsheet",
     "text": "Returns. Past performance tables are not used for factual FAQ answers. | Scheme Returns (%) | | Benchmark Returns (%) | This block is performance-only and not used for factual FAQ answers. This factual note for HDFC Multi Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -567,8 +1602,7 @@
     "scheme_aliases": [
       "hdfc multi cap",
       "hdfc multicap",
-      "hdfc multi cap fund",
-      "multi cap direct growth"
+      "hdfc multi cap fund"
     ],
     "topic": "riskometer",
     "text": "ed page; confirm on AMC application materials for subsequent purchases. Lock-in Lock-in period NA Not an ELSS scheme. Riskometer Riskometer Very High Benchmark NIFTY500 MultiCap 50:25:25 (TRI) Returns Past performance tables are not used for factual FAQ answers. | Scheme Returns (%) | | Benchmark Returns (%) | Statements Use official AMC / CAMS / MF Central portals for account statements and capital gains reports. This factual note for HDFC Multi Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -755,8 +1789,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "expense_ratio",
     "text": "Expense Ratio. Total Expense Ratio (TER) Including Additional Expenses and Goods and Service Tax on Management Fees, if any. 0.79 This factual note for HDFC Small Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -775,8 +1808,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "exit_load",
     "text": "Exit Load. In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment. This factual note for HDFC Small Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -795,8 +1827,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "min_sip",
     "text": "Minimum SIP. Min SIP ₹ 100 This factual note for HDFC Small Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -815,8 +1846,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "min_lump_sum",
     "text": "Minimum Lump Sum. What is the minimum investment in HDFC Small Cap Fund? Rs.100/- and any amount thereafter This factual note for HDFC Small Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -835,8 +1865,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "elss_lock_in",
     "text": "Lock-in. A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in. This scheme is not presented as ELSS; treat lock-in as not applicable for ELSS purposes. This factual note for HDFC Small Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -855,8 +1884,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "benchmark",
     "text": "Benchmark. BSE 250 SmallCap Index (Total Returns Index) FAQ: What benchmark does HDFC Small Cap Fund track? HDFC Small Cap Fund is benchmarked against BSE 250 SmallCap Index (TRI) This factual note for HDFC Small Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
@@ -875,8 +1903,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "performance_factsheet",
     "text": "Returns. Past performance may or may not be sustained in future and is not a guarantee of any future returns. | Scheme Returns (%) | | Benchmark Returns (%) | This block is performance-only and not used for factual FAQ answers. This factual note for HDFC Small Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
@@ -895,8 +1922,7 @@
     "scheme_aliases": [
       "hdfc small cap",
       "hdfc smallcap",
-      "hdfc small cap fund",
-      "small cap direct growth"
+      "hdfc small cap fund"
     ],
     "topic": "riskometer",
     "text": "Funds have a 3-year lock-in. This scheme is not presented as ELSS; treat lock-in as not applicable for ELSS purposes. Riskometer Riskometer Very High Benchmark BSE 250 SmallCap Index (Total Returns Index) FAQ: What benchmark does HDFC Small Cap Fund track? HDFC Small Cap Fund is benchmarked against BSE 250 SmallCap Index (TRI) Returns Past performance may or may not be sustained in future and is not a guarantee of any future returns. | Scheme Returns (%) | | Benchmark Returns (%) | Statements Download statemen",
@@ -906,6 +1932,708 @@
     "doc_type": "scheme_page",
     "split_method": "label",
     "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "d763f57afee08feacee3f5a61ebe7b56fba00d324f8d0650a1a20115aabdb129",
+    "parent_id": "23291cb296800a12455d74c6c13b1187a6acafc11b0bed245a5a3246a2085abf",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.84% This factual note for ITI Small Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "92ae98354c6f7be983a94980315bffd5e8d9d4feebb72fd236e2deb99dc9de53",
+    "parent_id": "1750b5d901d13c4951af85f3869c77d2a3ba0062721e5e214260b43e807a0755",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 0.50% if redeemed within 3 months This factual note for ITI Small Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "1af5bf33cf566b2b9e4f2c6accd57743e3343bd1ecb0bf3cfb7def8d82a06245",
+    "parent_id": "7c64da9f3c24b5253de2331d5f5f2a6361523f10217a9895b08f1bcf295af0fd",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹500 This factual note for ITI Small Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "e41b38b35558863142b0adf5953b0422840eeb4239d4a0e721c2b0834088a294",
+    "parent_id": "8a2f5f2f42768abb0af937b162731624e984a8922cc11d2bdb0dd176bdfebed3",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹5,000 This factual note for ITI Small Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "e739c3f4002709f4cf9c3748750a4939e2b11efb06fc229b3f1b069734d43f1b",
+    "parent_id": "3f70a861158687944eab3fa19418915cced68b5f8c71a01aecd1af7225a717c7",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for ITI Small Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "093e614e3344e0fc5743d4d5731dcb9c8b1c36788fe151c2ccaf89e3313cbae7",
+    "parent_id": "91c712c96dc2877b873687675522587d3621f042d503bfb9317650ab1cd50af3",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY Smallcap 250 TRI This factual note for ITI Small Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "77b275e6a180c70e0ce2e1293761a8a86c2b2f371f10ed3323ae661ce94e1d4b",
+    "parent_id": "211bd91c8450966c2fd30f369cd2915379a87d5ac9cca3664372f563176a3c18",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for ITI Small Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "dfee6547f1af0aac6dc4a388487d40eca4c2a45b897e3d701840cf06c3eca977",
+    "parent_id": "a4510d15b40a6fcc28e660d1f6c0f272b1a9ee947a11bb5c1bd2cec5df0841b3",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for ITI Small Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "783415462a3b08731e287b3be1b20699ad96c8c500244d86cb6a4c576c5e924c",
+    "parent_id": "64eb82766fb666e485322738f0dc48c7a04448b93c4c20e281a5dcf84777ad8e",
+    "scheme_id": "iti_small_cap_direct_growth",
+    "scheme_aliases": [
+      "iti small cap",
+      "iti smallcap",
+      "iti small cap fund"
+    ],
+    "topic": "riskometer",
+    "text": "₹500 Minimum Lump Sum Minimum application amount for lumpsum investment ₹5,000 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY Smallcap 250 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for ITI Small Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.itiamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 112,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "a803080832ffdccb3957884af18e52540e8f00e04214eeedc2a2d9dca635eb1a",
+    "parent_id": "88c593dff300a35b13117988530e44c7d4b365545914f693efbe151963a8a010",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.10% This factual note for Navi Nifty 50 Index Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c9b447c5f899ad44b5b2c15474e3ed0ccdc11046480e6903f523b60647981ea8",
+    "parent_id": "604e4b5de0fee2d7de877039840f15f491463e122af5c8a2488f2507fbf9195b",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. Nil This factual note for Navi Nifty 50 Index Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "9f6ffc543bcbbd00fbf467bc85f8b67d7d04f5152c7da1ce15fb8d88e972ee36",
+    "parent_id": "89bdd6758e743633aca8decf6d1114e0dbece0a523b094526d6edb22ad2ebbc4",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹100 This factual note for Navi Nifty 50 Index Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "aa00c4a02ed15514950b354b9f297fd776a6865e9f80ad5f6859fa1af9331ed6",
+    "parent_id": "f2bc32b1a5eff224458f93cb65e13a4d889eb6d0d282626cb855d9a26c6d92f4",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹100 This factual note for Navi Nifty 50 Index Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "3dcb8d99b430bf7f6ce1155f861da1bdbf87a5ce6e6306afcd1c3421d95a815b",
+    "parent_id": "d3fbb4f8d074afd3c4f9e53d5589ba421ba9d93343f1fff669656e280fbb3393",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for Navi Nifty 50 Index Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "cbc3572eed55b9b932aac71279577a48a9466057d2789303bf7bb5ea71e636a2",
+    "parent_id": "f120461d14df54a00b3f9f8267d7e334e8c8a7b1e806237df2f9aa9bc91f0c0d",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY 50 TRI This factual note for Navi Nifty 50 Index Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "df967cd64dc9b3ccb8612458f08b355f16944246c7102eeeba9239841691f2c1",
+    "parent_id": "38d0160f3d2c599a35a0b0d21301aedd602f66ff7a309184dd6a4886e67be50b",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for Navi Nifty 50 Index Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "f74081d32821255fe025f42b80ed309b1752c255b4ea71010aa54bdd1c2a79ea",
+    "parent_id": "c75ea0f00f905ffb0711e3905934d099fee75d471d701993b8245c14e6e3b19f",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Navi Nifty 50 Index Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "c2a13694183e80e5dc877d97acafc949b5fa1db8c9169f30e9b16dca4cc248ca",
+    "parent_id": "f125e92a8728edbf645acb3111f7e66cb24ca3bbcd690a6df73078e52623d97a",
+    "scheme_id": "navi_nifty_50_index_direct_growth",
+    "scheme_aliases": [
+      "navi nifty 50",
+      "navi nifty 50 index",
+      "navi nifty 50 index fund"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹100 Minimum Lump Sum Minimum application amount for lumpsum investment ₹100 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY 50 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for Navi Nifty 50 Index Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.navimutualfund.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 113,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "0f62cb7a7df6d6dcc1889cd40a14776c80685c62ccb120c480d2bbe961c79945",
+    "parent_id": "d64e47b98b011eadd355d2108309a2682212c00856ddefefac0a13e26fefeb68",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 1.17% This factual note for UTI Flexi Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "e5573986e6997defcc47a73a63df2b1649c4ddccac5c9a7c1ee5792563a553fc",
+    "parent_id": "21d4511cbc7952fc9f08399bbeaf3909e4eb520aaec5f00dc3d85ebfe5debb84",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. 1% on units in excess of 10% of investment if redeemed within 1 year This factual note for UTI Flexi Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "04e9855908ee8947f919a80571cad89b28afd3df8364d61011cea0825aa11610",
+    "parent_id": "2cef5bda0dd79a20996c8e694b3b5eb1d90df16a52e6c290b27f5a37d48d732e",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹25 This factual note for UTI Flexi Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "e6aa7ade828f3f0b0d9d55d2e39be22cdbb9aef688ed1b6ad606c007f97c240e",
+    "parent_id": "cfbc435f676d883788cf44ad9335668dc6c6095f12aeb60792f0e0f571d83070",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹100 This factual note for UTI Flexi Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 80,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "dc8558a7fdf75ed98c2ebd82a79fea02f7c58b2015f3c45facd3b2e210fe4f33",
+    "parent_id": "e88f44058395173412bf14a873ddfce98d7b1c6842bfea55b73bf0d35f506c1b",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for UTI Flexi Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 87,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "cb5b923929881faf6a6557efe571f04f5013133ace2a7ab9fe4237d017609be7",
+    "parent_id": "4c9f450eb54e0b2bdd51b8a5a75c168ddfb601a7359d549d7512d6deb696c017",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. NIFTY 500 TRI This factual note for UTI Flexi Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 83,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "2ba6ee4751cfaf4724ad97c7fda7ebab84962cdf80cb489444df302f5feac576",
+    "parent_id": "6115d32f9c171ba22991838f952f6a70bb2bbdbe813bbb6b4a20a249d5277377",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for UTI Flexi Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "974fac8da66d7021ab5586933d4cf38b76411a158342eb113e40a55fa5b481ad",
+    "parent_id": "2a1232cf7d8ec8534c613f8555908a4eb132311560b73542603b82cf752404d2",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for UTI Flexi Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 89,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "2fa7bd2dd188afb7e2aa07e72229d5b0c658e2a8c6ff5e2befec3e09415d5e8c",
+    "parent_id": "0513c765f5402a3a2537a81a380fe1c91d045aee98788e1927549f02a67d4e19",
+    "scheme_id": "uti_flexi_cap_direct_growth",
+    "scheme_aliases": [
+      "uti flexi cap",
+      "uti flexicap",
+      "uti flexi cap fund",
+      "uti equity fund"
+    ],
+    "topic": "riskometer",
+    "text": "SIP ₹25 Minimum Lump Sum Minimum application amount for lumpsum investment ₹100 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark NIFTY 500 TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for UTI Flexi Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://www.utimf.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 112,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "eeda62089928914ff88e3dcdeccc7e457dcf7c05b33996a8813f5b1f37e4a341",
+    "parent_id": "cd3758485215e49bda6d442cc0b2c945422200bbf3e6f22bba9491b95592eb36",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "expense_ratio",
+    "text": "Expense Ratio. Total Expense Ratio (TER) 0.94% This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers expense ratio from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "8b77bcee3117be6ae218ecdadcb4f80ced4d76825f51dc0a24ea837de5fa72bf",
+    "parent_id": "e01f04508f2b20478b70c847bbac81a53bd31be9776ab9b34eae96f37faf21e8",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "exit_load",
+    "text": "Exit Load. Nil This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers exit load from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 84,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "2e57369e29ee219ce1bf833c55357bc57f5311a7ca15148e8d8faa458896237b",
+    "parent_id": "6f35a11047ba4a38caced846b2db3c3d3038c3a88c3b64503a2916c89ebd2caf",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "min_sip",
+    "text": "Minimum SIP. Min SIP ₹100 This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers min sip from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 86,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "030b4b44a1a0dce297c70709c991c35aa3a33b6b94b555fab51f14a0a15c147f",
+    "parent_id": "8365d29bbba8d1fc75687e6ca2d79870a9cd9d72e9aae17dee2dcbb929ae869c",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "min_lump_sum",
+    "text": "Minimum Lump Sum. Minimum application amount for lumpsum investment ₹500 This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers min lump sum from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 81,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "11f87b504dd3d60323c34f0bbd663c3ff8735aa631921df1f27155428de9e3ab",
+    "parent_id": "9f0683c5ca168e03cd31272131ce64e7ad10490fb0e1e96fb74818c9b1913a7a",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "elss_lock_in",
+    "text": "Lock-in. Lock-in period NA (not ELSS) This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers elss lock in from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 88,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "16ecb67bbe08ec675d50aa9a5c15658c4adce45f577b85de95129e66b3097b68",
+    "parent_id": "9e011b4ebf7f996e26b3a5005fe15ae225e1ee2ce93ddeb99f64a71d4689b094",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "benchmark",
+    "text": "Benchmark. BSE 150 MidCap TRI This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers benchmark from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 85,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "f658849ec4e9ce0a0b0cb211a31c8050d562412e6ee166802289653615ab68af",
+    "parent_id": "639bca641af2b6154b55303233bd10c793fa8805c5b87f291fcca7271b45ee06",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "performance_factsheet",
+    "text": "Returns. Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. This block is performance-only and not used for factual FAQ answers. This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers performance factsheet from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": true
+  },
+  {
+    "chunk_id": "a974a9dd3f5c39a9060183625e899a13a2623c4c5cc0597ed2b38b3b0532fca1",
+    "parent_id": "9caf5ca6bc01ffbf2360fe3380492f813c0c1f5333c36d50cd25e1c00b8f588e",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "statements_process",
+    "text": "Statements. Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers statements process from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents. Always prefer the AMC scheme page or SID/KIM over third-party blogs. Always prefer the AMC scheme page or SID/KIM over third-party blogs.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "heading",
+    "token_count": 90,
+    "is_performance_only": false
+  },
+  {
+    "chunk_id": "821a7f143b6a338dea4755982b9789e072f0924c67b52b54e4611bd12af94070",
+    "parent_id": "6f9327a309d79c10f75d54761ff2dfd2dce3a9a13a762f429ff126bd0a313a37",
+    "scheme_id": "whiteoak_mid_cap_direct_growth",
+    "scheme_aliases": [
+      "whiteoak mid cap",
+      "whiteoak capital mid cap",
+      "white oak mid cap",
+      "whiteoak midcap"
+    ],
+    "topic": "riskometer",
+    "text": "IP ₹100 Minimum Lump Sum Minimum application amount for lumpsum investment ₹500 Lock-in Lock-in period NA (not ELSS) Riskometer Riskometer Very High Benchmark BSE 150 MidCap TRI Returns Past performance tables are excluded from factual FAQ answers. Use the official AMC scheme page or factsheet for returns. Statements Investors can download account statements via the AMC investor portal, RTA (CAMS/KFin), or MF Central on official channels only. This factual note for WhiteOak Capital Mid Cap Fund – Direct Growth covers riskometer from the cited official source. Confirm the latest disclosure on the citation URL. This assistant provides facts only and does not give investment advice. Figures may change when the AMC updates scheme documents.",
+    "source_url": "https://mf.whiteoakamc.com/",
+    "source_trust": "amc",
+    "last_updated": "2026-11-30",
+    "doc_type": "scheme_page",
+    "split_method": "label",
+    "token_count": 114,
     "is_performance_only": false
   }
 ]

@@ -1,6 +1,6 @@
 # Mutual Fund FAQ Assistant
 
-Facts-only RAG FAQ for selected **HDFC** Direct Growth mutual fund schemes.
+Facts-only RAG FAQ for curated **Direct Growth** mutual fund schemes (5 HDFC + 10 other AMC flagships).
 
 > **Disclaimer (reuse this exact string):**  
 > **Facts-only. No investment advice.**
@@ -13,26 +13,22 @@ Same constant is set in `.env` / `.env.example` (`DISCLAIMER`), backend `DISCLAI
 
 A compliance-first assistant that answers **objective scheme facts** (expense ratio, exit load, SIP minimums, riskometer, benchmark, statements process, etc.) from a curated official corpus. It **refuses** investment advice, does **not** compute returns, and returns **at most one citation** plus a last-updated footer.
 
-**Not in scope:** other AMCs, live portfolio/KYC, multi-thread chat persistence, peer “better/worse” rankings.
+**Not in scope:** full AMC catalogs (flagships only), live portfolio/KYC, multi-thread chat persistence, peer “better/worse” rankings.
 
 Pipeline (see [`docs/architecture.md`](docs/architecture.md)):  
 `PII → Intent → (Refuse | Performance factsheet | Hybrid RAG) → Format` → single-session UI via `POST /ask`.
 
 ---
 
-## Schemes (AMC: HDFC)
+## Schemes (15 curated Direct Growth flagships)
 
-Corpus facts as of **2026-11-27** (registry `collected_at`: 2026-11-29). Groww URLs are **seed / discovery**; citations prefer AMC / AMFI / SEBI when present.
+Corpus facts as of **2026-11-30**. Groww URLs are **seed / discovery**; citations prefer AMC / AMFI / SEBI when present. Full catalogs per AMC are **not** indexed.
 
-| Scheme | `scheme_id` | Seed (Groww) | AMC page |
-|--------|-------------|--------------|----------|
-| HDFC Large Cap Fund – Direct Growth | `hdfc_large_cap_direct_growth` | [Groww](https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth) | [HDFC](https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct) |
-| HDFC Mid Cap Fund – Direct Growth | `hdfc_mid_cap_direct_growth` | [Groww](https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth) | [HDFC](https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct) |
-| HDFC Small Cap Fund – Direct Growth | `hdfc_small_cap_direct_growth` | [Groww](https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth) | [HDFC](https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct) |
-| HDFC Multi Cap Fund – Direct Growth | `hdfc_multi_cap_direct_growth` | [Groww](https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth) | [HDFC](https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct) |
-| HDFC Silver ETF FoF – Direct Growth | `hdfc_silver_etf_fof_direct_growth` | [Groww](https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth) | [HDFC](https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fof/direct) |
+**HDFC (5):** Large Cap, Mid Cap, Small Cap, Multi Cap, Silver ETF FoF.
 
-Full registry: [`data/registry/sources.json`](data/registry/sources.json).
+**Other AMCs (1 flagship each):** Carnelian Small Cap, Choice Large & Mid Cap, Bajaj Finserv Flexi Cap, Navi Nifty 50 Index, DSP Mid Cap, ABSL Flexi Cap, UTI Flexi Cap, Canara Robeco Large Cap, WhiteOak Mid Cap, ITI Small Cap.
+
+Full registry (scheme ids, aliases, seed + AMC URLs): [`data/registry/sources.json`](data/registry/sources.json). Flagship swaps: [`data/corpus/RESEARCH_NOTES.md`](data/corpus/RESEARCH_NOTES.md).
 
 ---
 
@@ -177,7 +173,7 @@ OpenAPI `/docs` is disabled when `APP_ENV=production`.
 
 Summary (full list: [`docs/known-limitations.md`](docs/known-limitations.md)):
 
-- **Five HDFC Direct Growth schemes only** — other AMCs/schemes → out of scope  
+- **Fifteen curated Direct Growth flagships** — full AMC catalogs and unlisted schemes → out of scope  
 - **No investment advice**, no return/CAGR calculations, no peer rankings  
 - **Single-session UI** — page reload clears chat; no server-side thread store (Phase 4 skipped)  
 - Answers depend on corpus **`last_updated` / facts_as_of`** — stale disclosures need re-ingest  
