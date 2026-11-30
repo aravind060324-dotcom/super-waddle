@@ -5,7 +5,7 @@ Ops refresh: [`runbook.md`](./runbook.md). Demo coverage: [`demo-script.md`](./d
 
 ## Product scope
 
-- Corpus covers **fifteen curated Direct Growth flagships** (5 HDFC + 1 each from Carnelian, Choice, Bajaj Finserv, Navi, DSP, ABSL, UTI, Canara Robeco, WhiteOak, ITI). Full AMC catalogs and unlisted schemes are out of scope.
+- Corpus covers **5 HDFC Direct Growth schemes** plus **full Direct Growth catalogs** for Carnelian, Choice, Bajaj Finserv, Navi, DSP, ABSL, UTI, Canara Robeco, WhiteOak, and ITI (Groww seed listings). Other AMCs / non-Direct / non-Growth plans are out of scope. Benchmark names are often missing on Groww and redirect to AMC SID/factsheet.
 - Groww URLs are **seed / discovery** context; authoritative citations prefer AMC / AMFI / SEBI links when present in the index.
 - **No** portfolio, KYC, account login, SIP calculators, or transaction actions.
 - **No** computed returns, CAGR, peer “better/worse” rankings, or personalized suitability.

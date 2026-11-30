@@ -1,6 +1,6 @@
 # Mutual Fund FAQ Assistant
 
-Facts-only RAG FAQ for curated **Direct Growth** mutual fund schemes (5 HDFC + 10 other AMC flagships).
+Facts-only RAG FAQ for curated **Direct Growth** mutual fund schemes (5 HDFC schemes + full catalogs for 10 other AMCs).
 
 > **Disclaimer (reuse this exact string):**  
 > **Facts-only. No investment advice.**
@@ -13,22 +13,22 @@ Same constant is set in `.env` / `.env.example` (`DISCLAIMER`), backend `DISCLAI
 
 A compliance-first assistant that answers **objective scheme facts** (expense ratio, exit load, SIP minimums, riskometer, benchmark, statements process, etc.) from a curated official corpus. It **refuses** investment advice, does **not** compute returns, and returns **at most one citation** plus a last-updated footer.
 
-**Not in scope:** full AMC catalogs (flagships only), live portfolio/KYC, multi-thread chat persistence, peer “better/worse” rankings.
+**Not in scope:** live portfolio/KYC, multi-thread chat persistence, peer “better/worse” rankings.
 
 Pipeline (see [`docs/architecture.md`](docs/architecture.md)):  
 `PII → Intent → (Refuse | Performance factsheet | Hybrid RAG) → Format` → single-session UI via `POST /ask`.
 
 ---
 
-## Schemes (15 curated Direct Growth flagships)
+## Schemes (full AMC catalogs + 5 HDFC)
 
-Corpus facts as of **2026-11-30**. Groww URLs are **seed / discovery**; citations prefer AMC / AMFI / SEBI when present. Full catalogs per AMC are **not** indexed.
+Corpus facts as of **2026-11-30**. Groww URLs are **seed / discovery**; citations prefer AMC / AMFI / SEBI when present.
 
-**HDFC (5):** Large Cap, Mid Cap, Small Cap, Multi Cap, Silver ETF FoF.
+**HDFC (5 explicit schemes):** Large Cap, Mid Cap, Small Cap, Multi Cap, Silver ETF FoF.
 
-**Other AMCs (1 flagship each):** Carnelian Small Cap, Choice Large & Mid Cap, Bajaj Finserv Flexi Cap, Navi Nifty 50 Index, DSP Mid Cap, ABSL Flexi Cap, UTI Flexi Cap, Canara Robeco Large Cap, WhiteOak Mid Cap, ITI Small Cap.
+**Full Direct Growth catalogs** (Groww `fund_house` listing): Carnelian, Choice, Bajaj Finserv, Navi, DSP, Aditya Birla Sun Life, UTI, Canara Robeco, WhiteOak Capital, ITI (~320 schemes). Refresh via `scripts/expand_full_amc_catalog.py` then `python scripts/ingest.py`.
 
-Full registry (scheme ids, aliases, seed + AMC URLs): [`data/registry/sources.json`](data/registry/sources.json). Flagship swaps: [`data/corpus/RESEARCH_NOTES.md`](data/corpus/RESEARCH_NOTES.md).
+Full registry: [`data/registry/sources.json`](data/registry/sources.json). Research notes: [`data/corpus/RESEARCH_NOTES.md`](data/corpus/RESEARCH_NOTES.md).
 
 ---
 
@@ -173,7 +173,7 @@ OpenAPI `/docs` is disabled when `APP_ENV=production`.
 
 Summary (full list: [`docs/known-limitations.md`](docs/known-limitations.md)):
 
-- **Fifteen curated Direct Growth flagships** — full AMC catalogs and unlisted schemes → out of scope  
+- **Curated corpus:** 5 HDFC schemes + full Direct Growth catalogs for the 10 listed AMCs — other houses / plans → out of scope  
 - **No investment advice**, no return/CAGR calculations, no peer rankings  
 - **Single-session UI** — page reload clears chat; no server-side thread store (Phase 4 skipped)  
 - Answers depend on corpus **`last_updated` / facts_as_of`** — stale disclosures need re-ingest  

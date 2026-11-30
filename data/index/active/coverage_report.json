@@ -3,11 +3,11 @@
   "errors": [],
   "warnings": [],
   "stats": {
-    "child_count": 135,
-    "parent_count": 135,
-    "factual_count": 120,
+    "child_count": 2925,
+    "parent_count": 2925,
+    "factual_count": 2600,
     "dup_chunk_ids": 0,
-    "avg_child_tokens": 89.7,
+    "avg_child_tokens": 89.6,
     "token_band_ratio": 1.0,
     "orphan_parents": 0
   },
@@ -62,7 +62,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "carnelian_small_cap_direct_growth": {
+    "carnelian_small_cap_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -72,7 +72,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "choice_large_mid_cap_direct_growth": {
+    "carnelian_liquid_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -82,7 +82,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "bajaj_finserv_flexi_cap_direct_growth": {
+    "choice_overnight_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -92,7 +92,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "navi_nifty_50_index_direct_growth": {
+    "choice_large_mid_cap_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -102,7 +102,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "dsp_mid_cap_direct_growth": {
+    "choice_nifty_next_50_index_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -112,7 +112,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "absl_flexi_cap_direct_growth": {
+    "choice_nifty_50_index_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -122,7 +122,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "uti_flexi_cap_direct_growth": {
+    "bajaj_finserv_flexi_cap_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -132,7 +132,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "canara_robeco_large_cap_direct_growth": {
+    "bajaj_finserv_money_market_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -142,7 +142,7 @@
       "benchmark": true,
       "statements_process": true
     },
-    "whiteoak_mid_cap_direct_growth": {
+    "bajaj_finserv_overnight_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -152,7 +152,3107 @@
       "benchmark": true,
       "statements_process": true
     },
-    "iti_small_cap_direct_growth": {
+    "bajaj_finserv_arbitrage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_liquid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_gilt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_banking_and_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_large_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_nifty_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_elss_tax_saver_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_large_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_banking_and_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_consumption_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_equity_savings_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_nifty_next_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_small_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "bajaj_finserv_ultra_short_to_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_next_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_aggressive_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_flexi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_midcap_150_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_bank_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_large_midcap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_elss_tax_saver_nifty_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_bse_sensex_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_liquid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_india_manufacturing_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_multi_asset_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_500_multicap_50_25_25_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_smallcap250_momentum_quality_100_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_it_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_midsmallcap_400_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "navi_nifty_reits_realty_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_value_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_50_equal_weight_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_corporate_bond_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_india_t_i_g_e_r_the_infrastructure_growth_and_economic_reforms_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_next_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_elss_tax_saver_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_large_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_dynamic_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_equity_savings_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_conservative_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_liquid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_focused_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_large_mid_cap_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_micro_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_aggressive_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_ultra_short_term_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_medium_term_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_gilt_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_small_and_midcap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_floating_interest_rates_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_arbitrage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_short_term_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_overnight_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_credit_risk_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_midcap_150_quality_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_money_market_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_ultra_short_to_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_banking_and_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_dynamic_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_blackrock_natural_resources_new_energy_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_i_come_plus_arbitrage_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_sdl_plus_g_sec_sep_2027_50_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_sdl_plus_g_sec_jun_2028_30_70_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_crisil_ibx_50_50_gilt_plus_sdl_april_2033_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_quant_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_10_year_constant_maturity_gilt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_healthcare_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_midcap_150_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_private_bank_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_smallcap_250_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_smallcap250_quality_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_top_10_equal_weight_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_bse_sensex_next_30_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_financial_services_sectoral_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_500_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_banking_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_business_cycle_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_multi_asset_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_bank_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty_it_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_nifty500_flexicap_quality_30_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "dsp_silver_etf_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_cash_plus_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_retirement_fund_the_30s_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_next_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_corporate_bond_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_50_equal_weight_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_conservative_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_enhanced_arbitrage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_floating_interest_rate_direct_fund_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_long_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_financial_services_3_to_6_months_debt_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_pharma_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_infrastructure_fund_plan_a_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_multi_asset_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_smallcap_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_top_100_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_business_cycle_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_midcap_150_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_value_direct_fund_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_retirement_fund_the_40s_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_large_cap_direct_fund_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_equity_savings_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_retirement_fund_the_50s_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_short_term_direct_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_banking_and_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_overnight_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_new_millennium_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_financial_services_9_12_months_debt_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_multi_asset_passive_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_small_midcap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_mid_cap_fund_plan_a_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_elss_tax_saver_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_banking_and_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_bal_bhavishya_yojna_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_aggressive_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_consumption_direct_fund_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_ultra_short_term_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_money_market_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_ultra_short_to_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_gilt_fund_direct_plan_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_large_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_medium_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_dynamic_term_retail_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_medium_to_long_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_retirement_fund_the_50s_plus_debt_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_silver_etf_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_transportation_and_logistics_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "birla_sun_life_manufacturing_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_special_opportunities_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_psu_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_dynamic_asset_allocation_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_esg_integration_strategy_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_aggressive_hybrid_omni_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_conservative_hybrid_active_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_sdl_sep_2027_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_60_40_sdl_aaa_psu_apr_2027_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_gilt_apr_2029_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_50_50_gilt_plus_sdl_apr_2028_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_sdl_apr_2027_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_sdl_jun_2032_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_i_come_plus_arbitrage_active_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_gilt_apr_2028_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_mnc_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_bse_500_quality_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_aaa_financial_services_index_sep_2027_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_gilt_june_2027_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_financial_services_sectoral_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_quant_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "apex_hybrid_long_short_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_bse_500_momentum_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_bse_india_infrastructure_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_bse_total_market_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_crisil_ibx_gilt_april_2033_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "apex_equity_long_short_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_conglomerate_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "aditya_birla_sun_life_nifty_india_defence_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "apex_equity_ex_top_100_long_short_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_500_value_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_next_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_banking_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_pharma_and_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_large_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_equity_savings_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_dynamic_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_gilt_advantage_fund_long_term_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_banking_sector_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_wealth_builder_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty50_equal_weight_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_small_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_balanced_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_unit_scheme_1986_mastershare_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_mis_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_i_come_opportunities_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_spread_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_money_market_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_ultra_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_corporate_bond_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_floating_interest_rates_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_liquid_cash_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_value_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_infrastructure_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_focused_fund_30_stocks_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_india_lifestyle_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_ultra_short_to_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_short_term_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_medium_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_medium_to_long_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_g_sec_short_term_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_long_term_equity_fund_tax_saving_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_bse_sensex_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_children_s_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_long_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_silver_etf_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_transportation_and_logistics_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_mnc_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty200_momentum_30_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_crisil_sdl_maturity_june_2027_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_sdl_plus_aaa_psu_bond_apr_2028_75_25_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_bse_housing_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_crisil_sdl_maturity_april_2033_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_midcap_150_quality_50_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_bse_low_volatility_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_10_year_constant_maturity_gilt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_innovation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_financial_services_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_500_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_quant_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_i_come_plus_arbitrage_active_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_india_new_age_consumption_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_midcap_150_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty200_quality_30_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_balanced_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_bse_india_sector_leaders_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_alpha_low_volatility_30_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_india_manufacturing_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_midsmallcap_400_momentum_quality_100_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty_private_bank_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "uti_nifty500_shariah_index_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_infrastructure_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_focused_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_equity_diversified_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_elss_tax_saver_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_large_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_aggressive_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_consumption_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_small_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_monthly_i_come_plan_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_ultra_short_to_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_liquid_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_medium_to_long_term_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_overnight_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_gilt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_large_and_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_value_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_treasury_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_medium_term_opportunities_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_dynamic_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_banking_and_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_banking_and_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_manufacturing_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "canara_robeco_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_elss_tax_saver_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_arbitrage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_large_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_flexi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_liquid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_ultra_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_balanced_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_pharma_and_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_quality_equity_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_banking_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_consumption_opportunities_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_diversified_equity_small_cap_active_fof_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_special_opportunities_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_aggressive_hybrid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_digital_bharat_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_equity_savings_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_esg_best_in_class_strategy_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "whiteoak_capital_large_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_small_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_flexi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_focused_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_elss_tax_saver_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_ultra_short_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_banking_psu_debt_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_multi_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_banking_and_financial_services_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_large_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_balanced_advantage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_arbitrage_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_liquid_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_dynamic_term_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_pharma_and_healthcare_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_value_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_overnight_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_large_mid_cap_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_multi_asset_allocation_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_bharat_consumption_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "iti_business_cycle_fund_direct_growth": {
+      "expense_ratio": true,
+      "exit_load": true,
+      "min_sip": true,
+      "min_lump_sum": true,
+      "elss_lock_in": true,
+      "riskometer": true,
+      "benchmark": true,
+      "statements_process": true
+    },
+    "diviniti_equity_long_short_fund_direct_growth": {
       "expense_ratio": true,
       "exit_load": true,
       "min_sip": true,
@@ -293,7 +3393,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "bajaj_finserv_flexi_cap_direct_growth",
+            "scheme_id": "bajaj_finserv_flexi_cap_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
             "source_url": "https://www.bajajamc.com/"
@@ -305,7 +3405,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "navi_nifty_50_index_direct_growth",
+            "scheme_id": "navi_nifty_50_index_fund_direct_growth",
             "topic": "exit_load",
             "score": 0.03278688524590164,
             "source_url": "https://www.navimutualfund.com/"
@@ -313,11 +3413,11 @@
         ]
       },
       {
-        "query": "expense ratio DSP Mid Cap",
+        "query": "expense ratio DSP Midcap",
         "ok": true,
         "top": [
           {
-            "scheme_id": "dsp_mid_cap_direct_growth",
+            "scheme_id": "dsp_blackrock_small_and_midcap_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
             "source_url": "https://www.dspim.com/"
@@ -329,7 +3429,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "uti_flexi_cap_direct_growth",
+            "scheme_id": "uti_equity_fund_direct_growth",
             "topic": "exit_load",
             "score": 0.03278688524590164,
             "source_url": "https://www.utimf.com/"
@@ -341,7 +3441,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "canara_robeco_large_cap_direct_growth",
+            "scheme_id": "canara_robeco_large_cap_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
             "source_url": "https://www.canararobeco.com/"
@@ -353,7 +3453,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "whiteoak_mid_cap_direct_growth",
+            "scheme_id": "whiteoak_capital_mid_cap_fund_direct_growth",
             "topic": "exit_load",
             "score": 0.03278688524590164,
             "source_url": "https://mf.whiteoakamc.com/"
@@ -365,7 +3465,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "iti_small_cap_direct_growth",
+            "scheme_id": "iti_small_cap_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
             "source_url": "https://www.itiamc.com/"
@@ -377,10 +3477,10 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "carnelian_small_cap_direct_growth",
+            "scheme_id": "carnelian_small_cap_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
-            "source_url": "https://carnelianmf.com/funds/carnelian-small-cap"
+            "source_url": "https://carnelianmf.com/"
           }
         ]
       },
@@ -389,7 +3489,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "choice_large_mid_cap_direct_growth",
+            "scheme_id": "choice_large_mid_cap_fund_direct_growth",
             "topic": "exit_load",
             "score": 0.03278688524590164,
             "source_url": "https://choicemf.com/"
@@ -401,7 +3501,7 @@
         "ok": true,
         "top": [
           {
-            "scheme_id": "absl_flexi_cap_direct_growth",
+            "scheme_id": "birla_sun_life_equity_fund_direct_growth",
             "topic": "expense_ratio",
             "score": 0.03278688524590164,
             "source_url": "https://mutualfund.adityabirlacapital.com/"

@@ -1,0 +1,68 @@
+{
+  "scheme_id": "dsp_nifty_sdl_plus_g_sec_sep_2027_50_50_index_fund_direct_growth",
+  "name": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth",
+  "plan": "Direct Growth",
+  "amc": "DSP Mutual Fund",
+  "category": "Target Maturity",
+  "facts_as_of": "2026-11-30",
+  "sources": {
+    "amc": "https://www.dspim.com/",
+    "seed": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth"
+  },
+  "facts": {
+    "expense_ratio": {
+      "text": "Expense ratio / TER is the annual fee charged to manage the scheme, expressed as a percentage of average net assets and reflected in the published NAV. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, the Direct Growth TER disclosed on the cited Groww seed listing is 0.16%. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "0.16%",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "exit_load": {
+      "text": "Exit load is a fee that may apply when units are redeemed or switched out within a specified period from allotment. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, the current disclosed exit load is: Nil. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "Nil",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "min_sip": {
+      "text": "Systematic Investment Plan (SIP) allows investing a fixed amount at regular intervals. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, the minimum SIP amount published on the cited source is ₹100.0. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "₹100.0",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "min_lump_sum": {
+      "text": "Lumpsum purchase means investing a one-time amount into the scheme instead of a SIP. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, the minimum lumpsum / first investment amount published on the cited source is ₹100.0. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "₹100.0",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "elss_lock_in": {
+      "text": "Equity Linked Savings Schemes (ELSS) carry a statutory three-year lock-in under tax-saving rules. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, lock-in status is NA (not ELSS). Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "NA (not ELSS)",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "riskometer": {
+      "text": "SEBI product riskometer classifies mutual fund schemes by risk level for investor labelling. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, the disclosed risk classification on the cited source is Moderate. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "Moderate",
+      "source_url": "https://groww.in/mutual-funds/dsp-nifty-sdl-plus-g-sec-sep-2027-50:50-index-fund-direct-growth",
+      "source_trust": "seed_groww",
+      "doc_type": "seed"
+    },
+    "benchmark": {
+      "text": "A scheme benchmark is a market index used to compare scheme performance; this FAQ does not compute returns. For DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth, See scheme SID / AMC factsheet (benchmark not on Groww listing seed). Open the AMC SID or factsheet via the citation URL for the official benchmark name. Facts as of 2026-11-30. This FAQ reports disclosed scheme facts only and does not compare funds or recommend investments. Source trust prefers official AMC disclosures over aggregator mirrors whenever both are available.",
+      "value": "See scheme SID / AMC factsheet (benchmark not on Groww listing seed)",
+      "source_url": "https://www.dspim.com/",
+      "source_trust": "amc",
+      "doc_type": "scheme_page"
+    }
+  },
+  "performance_note": {
+    "text": "Past performance figures for DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund – Direct Growth may appear on AMC pages and aggregators. This facts-only assistant does not calculate, estimate, or quote returns, CAGR, or rankings. For performance data, open the official AMC scheme page or download the latest factsheet from the citation URL. Past performance is not a guarantee of future results.",
+    "source_url": "https://www.dspim.com/",
+    "is_performance_only": true
+  }
+}

@@ -77,14 +77,22 @@ def test_keyword_bm25_path_exit_load_and_ter():
             meta=store["meta"],
         )
         assert hits and hits[0]["topic"] == case["topic"]
-        # BM25 alone should also surface the topic (not dense-only)
-        bm25_hits = [
-            (i, s)
-            for i, s in store["bm25"].score(case["query"])
-            if s > 0
-        ][:10]
+        # BM25 alone should also surface the topic (not dense-only).
+        # With full AMC catalogs, filter to the target scheme and use a wider top-k.
         by_id = {c["chunk_id"]: c for c in store["children"]}
-        topics = {by_id[i]["topic"] for i, _ in bm25_hits if i in by_id}
+        bm25_hits = []
+        for i, s in store["bm25"].score(case["query"]):
+            if s <= 0:
+                continue
+            child = by_id.get(i)
+            if not child:
+                continue
+            if child.get("scheme_id") != case["scheme_id"]:
+                continue
+            bm25_hits.append((i, s))
+            if len(bm25_hits) >= 20:
+                break
+        topics = {by_id[i]["topic"] for i, _ in bm25_hits}
         assert case["topic"] in topics, case
 
 

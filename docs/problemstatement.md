@@ -23,35 +23,11 @@ Design and implement a lightweight **Retrieval-Augmented Generation (RAG)** assi
 
 ### 1. Corpus Definition
 
-- Curate **one flagship Direct Growth scheme** per AMC listing below, plus the five HDFC scheme pages
-- Groww URLs are seed / discovery; citations prefer AMC / AMFI / SEBI
+- **HDFC:** the five explicit Groww scheme pages (Mid Cap, Small Cap, Large Cap, Silver ETF FoF, Multi Cap)
+- **Other AMCs:** full **Direct Growth** catalogs from each Groww AMC listing below (Carnelian, Choice, Bajaj Finserv, Navi, DSP, ABSL, UTI, Canara Robeco, WhiteOak Capital, ITI)
+- Groww URLs are seed / discovery; citations prefer AMC / AMFI / SEBI when available
 
-**HDFC schemes (Groww scheme pages):**
-
-| Scheme | Seed URL |
-|--------|----------|
-| HDFC Mid Cap Fund – Direct Growth | https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth |
-| HDFC Small Cap Fund – Direct Growth | https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth |
-| HDFC Large Cap Fund – Direct Growth | https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth |
-| HDFC Silver ETF FoF – Direct Growth | https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth |
-| HDFC Multi Cap Fund – Direct Growth | https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth |
-
-**Additional AMC listings (one flagship Direct Growth each):**
-
-| AMC (Groww listing) | Curated flagship |
-|---------------------|------------------|
-| Carnelian | Carnelian Small Cap Fund – Direct Growth |
-| Choice | Choice Large & Mid Cap Fund – Direct Growth |
-| Bajaj Finserv | Bajaj Finserv Flexi Cap Fund – Direct Growth |
-| Navi | Navi Nifty 50 Index Fund – Direct Growth |
-| DSP | DSP Mid Cap Fund – Direct Growth |
-| Aditya Birla Sun Life | ABSL Flexi Cap Fund – Direct Growth |
-| UTI | UTI Flexi Cap Fund – Direct Growth |
-| Canara Robeco | Canara Robeco Large Cap Fund – Direct Growth |
-| WhiteOak Capital | WhiteOak Capital Mid Cap Fund – Direct Growth |
-| ITI | ITI Small Cap Fund – Direct Growth |
-
-See `data/registry/sources.json` and `data/corpus/RESEARCH_NOTES.md` for seed/AMC URLs and flagship swaps.
+See `data/registry/sources.json`, `scripts/expand_full_amc_catalog.py`, and `data/corpus/RESEARCH_NOTES.md`.
 
 ### 2. FAQ Assistant Requirements
 
@@ -125,7 +101,7 @@ Do not collect, store, or process:
 |-------------|---------|
 | **README** | Setup instructions, selected AMCs/schemes, architecture overview (RAG), known limitations — see root [`README.md`](../README.md) |
 | **Disclaimer snippet** | “Facts-only. No investment advice.” |
-| **Chat UI** | Single-session RAG FAQ via `POST /ask` (multi-thread backend **out of scope** — Phase 4 skipped; see [`phasewiseimplementationplan.md`](./phasewiseimplementationplan.md)) |
+| **Chat UI** | Single-session RAG FAQ via `POST /ask` (multi-thread backend **out of scope**) |
 | **Runbook + demo** | [`runbook.md`](./runbook.md), [`demo-script.md`](./demo-script.md) |
 
 ## Success Criteria

@@ -63,3 +63,25 @@ keeping the original five HDFC schemes. Facts curated primarily from Groww Direc
 - **Choice Mutual Fund**: No Choice Equity Fund on Groww; used Choice Large & Mid Cap Fund Direct Growth (flagship equity).
 - **Aditya Birla Sun Life Mutual Fund**: Frontline Equity not listed as Direct Growth on Groww; used ABSL Flexi Cap Fund (legacy Birla Sun Life Equity Fund seed URL).
 - **Canara Robeco Mutual Fund**: Bluechip Equity naming on Groww maps to Canara Robeco Large Cap Fund Direct Growth.
+
+## Full AMC catalog expansion (2026-11-30)
+
+Fetched Direct Growth schemes from Groww `fund_house` filter API for each AMC listing
+in the problem statement. HDFC remains the five explicit scheme URLs only.
+
+Counts:
+- Carnelian Mutual Fund: 2
+- Choice Mutual Fund: 4
+- Bajaj Finserv Mutual Fund: 21
+- Navi Mutual Fund: 17
+- DSP Mutual Fund: 57
+- Aditya Birla Sun Life Mutual Fund: 82
+- UTI Mutual Fund: 66
+- Canara Robeco Mutual Fund: 27
+- WhiteOak Capital Mutual Fund: 22
+- ITI Mutual Fund: 22
+- HDFC (explicit schemes kept): 5
+- Registry total: 325
+
+Facts are primarily Groww seed (`source_trust: seed_groww`). Benchmark names are often
+missing on the listing API and point readers to AMC SID/factsheet.
