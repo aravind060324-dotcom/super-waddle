@@ -23,7 +23,9 @@ COPY data /app/data
 COPY scripts /app/scripts
 
 # Fail the image build if bootstrap index is missing (do not rely on runtime ingest).
-RUN test -f /app/data/index/active/children.json \
+# If this fails with missing files, check .dockerignore still allows data/index/active/**
+RUN ls -la /app/data/index/active/ \
+    && test -f /app/data/index/active/children.json \
     && test -f /app/data/index/active/meta.json \
     && echo "Index OK" \
     && python -c "from app.main import app; print('import OK', app.title)"

@@ -20,8 +20,13 @@ frontend/dist
 frontend/.vite
 node_modules
 
-data/index/**
-!data/index/.gitkeep
+# Ship data/index/active into the image. Do NOT use data/index/** here —
+# that previously excluded children.json and broke the Dockerfile Index OK check.
+data/index/staging/
+data/index/staging/**
+data/index/embedding_cache.json
+data/index/backup-*/
+data/index/PHASE1_EMBEDDING_STATUS.md
 
 docs
 deploy
